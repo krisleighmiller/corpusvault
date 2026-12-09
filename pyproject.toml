@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corpusvault"
+version = "0.1.0"
+description = "Local, zero-leakage hybrid semantic search and retrieval-evaluation toolkit backed by SQLite (FTS5 + sqlite-vec)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Kris Leigh Miller"},
+]
+keywords = [
+    "sqlite",
+    "fts5",
+    "sqlite-vec",
+    "semantic-search",
+    "hybrid-search",
+    "fastembed",
+    "retrieval-evaluation",
+    "mcp",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Database",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Text Processing :: Indexing",
+]
+dependencies = [
+    "fastembed>=0.7.0",
+    "sqlite-vec>=0.1.6",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+mcp = [
+    "mcp>=1.2.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+corpusvault = "corpusvault.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "semantic: end-to-end semantic paraphrase retrieval tests using FastEmbedder",
+]

@@ -1,0 +1,224 @@
+{
+  "description": "Original conceptual retrieval evaluation suite over the ordered 260-book Project Gutenberg benchmark corpus (28 positive conceptual queries + 10 out-of-domain negative queries).",
+  "_instructions": "Run against indexed benchmark DBs with `corpusvault eval --db runs/gutenberg_260_structured.db runs/gutenberg_260_naive.db --queries benchmarks/gutenberg/eval_queries.json`.",
+  "queries": [
+    {
+      "id": "pos_01_colonial_separation",
+      "kind": "positive",
+      "query": "political justification for American colonies dissolving ties with King George over unconsented taxation and royal abuses",
+      "expected_doc_ids": ["pg1", "pg9897"]
+    },
+    {
+      "id": "pos_02_spinoza_revelation",
+      "kind": "positive",
+      "query": "Spinoza's rationalist analysis of biblical prophecy, Hebrew scripture, and imaginative versus philosophical knowledge",
+      "expected_doc_ids": ["pg989", "pg34283"]
+    },
+    {
+      "id": "pos_03_deist_bible_critique",
+      "kind": "positive",
+      "query": "eighteenth-century deist arguments rejecting revealed church dogma in favor of natural reason and scientific observation",
+      "expected_doc_ids": ["pg3743", "pg989", "pg34283"]
+    },
+    {
+      "id": "pos_04_briton_chronicles",
+      "kind": "positive",
+      "query": "early medieval Latin chronicles recounting the legendary ancestry of Britain, Vortigern, and Saxon invasions",
+      "expected_doc_ids": ["pg1972"]
+    },
+    {
+      "id": "pos_05_ulster_hound_hero",
+      "kind": "positive",
+      "query": "boyhood feats of the Irish hero Setanta at the royal court of Ulster in Gaelic legend",
+      "expected_doc_ids": ["pg5092"]
+    },
+    {
+      "id": "pos_06_latter_day_saints",
+      "kind": "positive",
+      "query": "doctrinal lectures defending Latter-day Saint history, Joseph Smith, and Mormon persecution in nineteenth-century America",
+      "expected_doc_ids": ["pg5630"]
+    },
+    {
+      "id": "pos_07_tacitus_germania",
+      "kind": "positive",
+      "query": "Roman historian's ethnographic account of ancient Germanic tribal customs alongside the biography of general Agricola in Britain",
+      "expected_doc_ids": ["pg7524"]
+    },
+    {
+      "id": "pos_08_eighteenth_century_cookery",
+      "kind": "positive",
+      "query": "traditional English household recipes for boiled puddings, roast meats, pastries, and domestic kitchen management",
+      "expected_doc_ids": ["pg10072", "pg10520"]
+    },
+    {
+      "id": "pos_09_morocco_berber_travels",
+      "kind": "positive",
+      "query": "nineteenth-century traveler's observations of Berber tribes, Moorish cities, and Saharan caravan trade in North Africa",
+      "expected_doc_ids": ["pg10356"]
+    },
+    {
+      "id": "pos_10_abelard_calamities",
+      "kind": "positive",
+      "query": "autobiographical letter of a medieval French logician recounting academic rivalries in Paris, secret marriage to Heloise, and monastic misfortune",
+      "expected_doc_ids": ["pg14268"]
+    },
+    {
+      "id": "pos_11_fugitive_slave_memoir",
+      "kind": "positive",
+      "query": "firsthand narrative of escaping Southern plantation bondage across the Ohio River toward freedom in Canada while trying to rescue family",
+      "expected_doc_ids": ["pg15398"]
+    },
+    {
+      "id": "pos_12_west_african_slave_trade",
+      "kind": "positive",
+      "query": "abolitionist eyewitness report from a late eighteenth-century expedition to the Guinea coast documenting African slave raids and coastal trading forts",
+      "expected_doc_ids": ["pg69156", "pg38716", "pg51371"]
+    },
+    {
+      "id": "pos_13_bahai_world_unity",
+      "kind": "positive",
+      "query": "Bahai principles calling for universal peace, international arbitration, harmony between science and religion, and collective security",
+      "expected_doc_ids": ["pg19238", "pg19299"]
+    },
+    {
+      "id": "pos_14_confederate_european_procurement",
+      "kind": "positive",
+      "query": "purchasing rifles, artillery, and military ordnance in Britain and Europe to run the naval blockade for Southern armies",
+      "expected_doc_ids": ["pg24469", "pg3035"]
+    },
+    {
+      "id": "pos_15_union_prison_escape",
+      "kind": "positive",
+      "query": "captured Union soldiers breaking out of Confederate military prisons and trekking secretly toward Federal lines",
+      "expected_doc_ids": ["pg49976", "pg69865", "pg38859", "pg49014"]
+    },
+    {
+      "id": "pos_16_erasmus_child_pedagogy",
+      "kind": "positive",
+      "query": "Renaissance humanist treatise advocating gentle early childhood instruction in classical letters rather than harsh schoolmaster beatings",
+      "expected_doc_ids": ["pg28338"]
+    },
+    {
+      "id": "pos_17_mongol_steppe_conquests",
+      "kind": "positive",
+      "query": "unification of nomadic Mongol clans and cavalry campaigns from the Eurasian steppes into Cathay under Temujin",
+      "expected_doc_ids": ["pg28667"]
+    },
+    {
+      "id": "pos_18_disputed_1876_election",
+      "kind": "positive",
+      "query": "constitutional controversy over contested state electoral vote returns and congressional counting authority after the 1876 presidential race",
+      "expected_doc_ids": ["pg29460"]
+    },
+    {
+      "id": "pos_19_lapland_naturalist_tour",
+      "kind": "positive",
+      "query": "eighteenth-century Swedish botanist's expedition journal describing Arctic Lapland flora, reindeer herding, and Sami livelihoods",
+      "expected_doc_ids": ["pg36059"]
+    },
+    {
+      "id": "pos_20_cottingley_fairies",
+      "kind": "positive",
+      "query": "investigation claiming Yorkshire photographs taken by two young girls provided genuine evidence of woodland fairies",
+      "expected_doc_ids": ["pg47506"]
+    },
+    {
+      "id": "pos_21_osage_naming_ritual",
+      "kind": "positive",
+      "query": "ethnographic record of Osage clan ceremonies, sacred songs, and ancestral rites for bestowing names upon infants",
+      "expected_doc_ids": ["pg49326", "pg21033", "pg25416", "pg58228"]
+    },
+    {
+      "id": "pos_22_nietzsche_genealogy",
+      "kind": "positive",
+      "query": "exposition of Nietzsche's critique of herd morality, the Ubermensch ideal, and the aristocratic will to power",
+      "expected_doc_ids": ["pg53260", "pg34283"]
+    },
+    {
+      "id": "pos_23_primitive_fire_making",
+      "kind": "positive",
+      "query": "museum study of indigenous wooden friction drills, bow drills, and flint-and-pyrites tools used to kindle fire",
+      "expected_doc_ids": ["pg53531"]
+    },
+    {
+      "id": "pos_24_leather_tanning_substitutes",
+      "kind": "positive",
+      "query": "eighteenth-century industrial proposal for curing animal hides into leather using plant extracts instead of scarce oak bark",
+      "expected_doc_ids": ["pg57576"]
+    },
+    {
+      "id": "pos_25_forty_seven_ronin",
+      "kind": "positive",
+      "query": "feudal Japanese drama of masterless samurai plotting patient vengeance for their lord's forced ritual suicide before accepting seppuku",
+      "expected_doc_ids": ["pg59421"]
+    },
+    {
+      "id": "pos_26_arizona_cliff_pueblos",
+      "kind": "positive",
+      "query": "prehistoric masonry pueblos and cliff dwellings built by farming communities in the Verde Valley and Wupatki region of Arizona",
+      "expected_doc_ids": ["pg59690", "pg65857"]
+    },
+    {
+      "id": "pos_27_spirit_distillation_alembic",
+      "kind": "positive",
+      "query": "practical manual on fermenting grain wash, rectifying brandy and cordials in copper stills, and extracting aromatic essential oils",
+      "expected_doc_ids": ["pg65020"]
+    },
+    {
+      "id": "pos_28_confucian_filial_piety",
+      "kind": "positive",
+      "query": "Confucian classic teaching reverent devotion toward parents as the moral root of family order and loyal state service",
+      "expected_doc_ids": ["pg75878"]
+    },
+    {
+      "id": "neg_01_bgp_routing",
+      "kind": "negative",
+      "query": "configuring BGP route reflectors and OSPF area border routers in Cisco IOS"
+    },
+    {
+      "id": "neg_02_lora_finetuning",
+      "kind": "negative",
+      "query": "fine-tuning LoRA adapter weights on quantized transformer checkpoints with PyTorch"
+    },
+    {
+      "id": "neg_03_graphql_dataloader",
+      "kind": "negative",
+      "query": "GraphQL schema federation N+1 resolver batching with Redis DataLoader"
+    },
+    {
+      "id": "neg_04_crispr_cas9",
+      "kind": "negative",
+      "query": "CRISPR Cas9 guide RNA off-target cleavage assay in HEK293 cell culture"
+    },
+    {
+      "id": "neg_05_obd2_sensor",
+      "kind": "negative",
+      "query": "diagnosing OBD-II catalytic converter oxygen sensor fault code P0420"
+    },
+    {
+      "id": "neg_06_wayland_pipewire",
+      "kind": "negative",
+      "query": "configuring Wayland compositor fractional scaling and PipeWire screen sharing on Linux"
+    },
+    {
+      "id": "neg_07_webrtc_ice",
+      "kind": "negative",
+      "query": "WebRTC STUN TURN ICE candidate negotiation for browser peer-to-peer video"
+    },
+    {
+      "id": "neg_08_lifepo4_bms",
+      "kind": "negative",
+      "query": "calibrating lithium iron phosphate BMS cell balancing voltage curves"
+    },
+    {
+      "id": "neg_09_zksnark_circuits",
+      "kind": "negative",
+      "query": "designing zero-knowledge succinct non-interactive zk-SNARK arithmetic circuits"
+    },
+    {
+      "id": "neg_10_nginx_quic",
+      "kind": "negative",
+      "query": "tuning NGINX reverse proxy HTTP/3 QUIC TLS 1.3 0-RTT session resumption"
+    }
+  ]
+}

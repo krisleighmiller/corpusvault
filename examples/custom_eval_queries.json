@@ -1,0 +1,28 @@
+{
+  "description": "Schema example for custom retrieval evaluation suites (see `corpusvault eval --init` to bootstrap from your own SQLite vault).",
+  "_instructions": "Positive queries specify conceptual questions and expected_doc_ids (or expected_keywords). Negative queries test honest out-of-domain rejection via calibrated cosine distance.",
+  "queries": [
+    {
+      "id": "pos_consensus_failover",
+      "kind": "positive",
+      "query": "how cluster nodes elect a replacement primary when heartbeats time out",
+      "expected_doc_ids": ["ops/raft-runbook.md", "ops/consensus-overview.md"]
+    },
+    {
+      "id": "pos_cert_rotation",
+      "kind": "positive",
+      "query": "short-lived workload identity certificate renewal interval",
+      "expected_doc_ids": ["security/mtls-policy.md"]
+    },
+    {
+      "id": "neg_culinary_pastry",
+      "kind": "negative",
+      "query": "laminated croissant butter puff pastry proofing temperature"
+    },
+    {
+      "id": "neg_baseball_pitching",
+      "kind": "negative",
+      "query": "left-handed bullpen reliever slider spin rate batting average"
+    }
+  ]
+}

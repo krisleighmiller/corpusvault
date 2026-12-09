@@ -1,0 +1,2608 @@
+{
+  "name": "corpusvault-gutenberg-ordered-260",
+  "description": "260 public-domain English Project Gutenberg works sampled in ascending eBook ID order across the library for reproducible hybrid semantic retrieval and chunking ablation.",
+  "count": 260,
+  "total_bytes": 19788165,
+  "works": [
+    {
+      "ebook_id": "1",
+      "doc_id": "pg1",
+      "rel_path": "1/pg1.txt",
+      "title": "The Declaration of Independence of the United States of America",
+      "author": "Thomas Jefferson",
+      "language": "English",
+      "bytes": 30838,
+      "sha256": "f3f110bf0b89fc70ae5277f9c863aa03effb27814b760d5b5526307540b9768c"
+    },
+    {
+      "ebook_id": "2",
+      "doc_id": "pg2",
+      "rel_path": "2/pg2.txt",
+      "title": "The United States Bill of Rights",
+      "author": "United States",
+      "language": "English",
+      "bytes": 22773,
+      "sha256": "077a835bf58cf8e0d3e416ebae17c34fa2cfa793f1700d204f8d42c467a25eab"
+    },
+    {
+      "ebook_id": "274",
+      "doc_id": "pg274",
+      "rel_path": "274/pg274.txt",
+      "title": "Disputation of Doctor Martin Luther on the Power and Efficacy of Indulgences",
+      "author": "Martin Luther",
+      "language": "English",
+      "bytes": 50094,
+      "sha256": "448d505741257e9393b98ed28f464072b384760f5480be25b811d081519269f5"
+    },
+    {
+      "ebook_id": "932",
+      "doc_id": "pg932",
+      "rel_path": "932/pg932.txt",
+      "title": "The Fall of the House of Usher",
+      "author": "Edgar Allan Poe",
+      "language": "English",
+      "bytes": 63429,
+      "sha256": "9842d8877c59e6e94912c4a05380f117caa3cc03ab74212ab8a57a071a6d6351"
+    },
+    {
+      "ebook_id": "989",
+      "doc_id": "pg989",
+      "rel_path": "989/pg989.txt",
+      "title": "Theologico-Political Treatise \u2014 Part 1",
+      "author": "Benedictus de Spinoza",
+      "language": "English",
+      "bytes": 199118,
+      "sha256": "da9bcd5f635729758390c586b7fc1312dd8c0be096e9ca9793c8bcc410adf4f2"
+    },
+    {
+      "ebook_id": "1677",
+      "doc_id": "pg1677",
+      "rel_path": "1677/pg1677.txt",
+      "title": "Alcibiades II",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 54034,
+      "sha256": "f5b50226f1a8a813d751325164f0770d0cc30b6fc5f2c0d2fcb22ac529ccacf9"
+    },
+    {
+      "ebook_id": "1972",
+      "doc_id": "pg1972",
+      "rel_path": "1972/pg1972.txt",
+      "title": "History of the Britons (Historia Brittonum)",
+      "author": "active 796 Nennius",
+      "language": "English",
+      "bytes": 100031,
+      "sha256": "82540ddd3d770d7b7bfda5f7b0917da32a01673bb135027cabc01ee6a838cc90"
+    },
+    {
+      "ebook_id": "3035",
+      "doc_id": "pg3035",
+      "rel_path": "3035/pg3035.txt",
+      "title": "The Day of the Confederacy: A Chronicle of the Embattled South",
+      "author": "Nathaniel W. Stephenson",
+      "language": "English",
+      "bytes": 290585,
+      "sha256": "ec250caac2c47ef2419564eac0881cf4b2320649e13499189abd91c0b96e7d23"
+    },
+    {
+      "ebook_id": "3114",
+      "doc_id": "pg3114",
+      "rel_path": "3114/pg3114.txt",
+      "title": "The Education of the Negro",
+      "author": "Charles Dudley Warner",
+      "language": "English",
+      "bytes": 53002,
+      "sha256": "bacfa3fdbb804119ec7139b0b3c2d729196d83320334d435007bd37a27f8cbc8"
+    },
+    {
+      "ebook_id": "3743",
+      "doc_id": "pg3743",
+      "rel_path": "3743/pg3743.txt",
+      "title": "The Writings of Thomas Paine \u2014 Volume 4 (1794-1796): The Age of Reason",
+      "author": "Thomas Paine",
+      "language": "English",
+      "bytes": 435273,
+      "sha256": "c42600449672f5622976b31a8664ef8a906d4a8ad74f04145f466e8dbe57bf8d"
+    },
+    {
+      "ebook_id": "4683",
+      "doc_id": "pg4683",
+      "rel_path": "4683/pg4683.txt",
+      "title": "Socrates",
+      "author": "Voltaire",
+      "language": "English",
+      "bytes": 72442,
+      "sha256": "8760a0847a950d412f947ae3e928338976c83a01833eb739bd703654d813d48b"
+    },
+    {
+      "ebook_id": "5092",
+      "doc_id": "pg5092",
+      "rel_path": "5092/pg5092.txt",
+      "title": "The Coming of Cuculain",
+      "author": "Standish O'Grady",
+      "language": "English",
+      "bytes": 236450,
+      "sha256": "0820eb3f70b0f6e43bc844f44ef031c5197d8e441384910dd3c6ac96cd546081"
+    },
+    {
+      "ebook_id": "5295",
+      "doc_id": "pg5295",
+      "rel_path": "5295/pg5295.txt",
+      "title": "Tales and Novels of J. de La Fontaine \u2014 Volume 21",
+      "author": "Jean de La Fontaine",
+      "language": "English",
+      "bytes": 41596,
+      "sha256": "c857817b76f8d9cb4f813be27f5298ebb6500f440cb545f6064c60c63cad235e"
+    },
+    {
+      "ebook_id": "5630",
+      "doc_id": "pg5630",
+      "rel_path": "5630/pg5630.txt",
+      "title": "The Story of \"Mormonism\" and The Philosophy of \"Mormonism\"",
+      "author": "James E. Talmage",
+      "language": "English",
+      "bytes": 169624,
+      "sha256": "d1ff67d2778ffcd420a180239f5ba34b523c8d5c4c5a01a3c3138d920e7629d9"
+    },
+    {
+      "ebook_id": "7524",
+      "doc_id": "pg7524",
+      "rel_path": "7524/pg7524.txt",
+      "title": "The Germany and the Agricola of Tacitus",
+      "author": "Cornelius Tacitus",
+      "language": "English",
+      "bytes": 314024,
+      "sha256": "65587e998056d183efac5321ec1324db3171cdaf2a277a03dc9c6dc88b78632a"
+    },
+    {
+      "ebook_id": "7584",
+      "doc_id": "pg7584",
+      "rel_path": "7584/pg7584.txt",
+      "title": "Widger's Quotes and Images from An Attic Philosopher in Paris by \u00c9mile Souvestre",
+      "author": "\u00c9mile Souvestre",
+      "language": "English",
+      "bytes": 23103,
+      "sha256": "e1df431017b3f8d79c1f023f6e11e9ceda1a66963e0c06206ccebdaee3526f8b"
+    },
+    {
+      "ebook_id": "7902",
+      "doc_id": "pg7902",
+      "rel_path": "7902/pg7902.txt",
+      "title": "American Historical and Literary Curiosities, Part 02",
+      "author": "J. Jay Smith",
+      "language": "English",
+      "bytes": 21678,
+      "sha256": "1591bf5a425ee770f1aee998a0896e7618958790f964c8733885e28060c00ad2"
+    },
+    {
+      "ebook_id": "7915",
+      "doc_id": "pg7915",
+      "rel_path": "7915/pg7915.txt",
+      "title": "American Historical and Literary Curiosities, Part 15.",
+      "author": "J. Jay Smith",
+      "language": "English",
+      "bytes": 21688,
+      "sha256": "f3c2e230f8b9ae908ae59488bf05f2e53b18ddb4d9c4447431b1eb97dae3f64e"
+    },
+    {
+      "ebook_id": "8333",
+      "doc_id": "pg8333",
+      "rel_path": "8333/pg8333.txt",
+      "title": "The Bible, Douay-Rheims, Book 33: Osee",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 57528,
+      "sha256": "997fafc50e43671ae430e82ae4d0fc3d7d114564c8d6b10f32df241d2089676a"
+    },
+    {
+      "ebook_id": "9055",
+      "doc_id": "pg9055",
+      "rel_path": "9055/pg9055.txt",
+      "title": "Bad Medicine",
+      "author": "Robert Sheckley",
+      "language": "English",
+      "bytes": 56419,
+      "sha256": "9e78d75c10a6c671528ec4395f8232608511e11b91eba59b4ae4e04dac1e1a9f"
+    },
+    {
+      "ebook_id": "9897",
+      "doc_id": "pg9897",
+      "rel_path": "9897/pg9897.txt",
+      "title": "Introductory American History",
+      "author": "Henry Eldridge Bourne",
+      "language": "English",
+      "bytes": 366692,
+      "sha256": "2b2c49cff55e3bac97a0a43c2ff870a232f353d58926988ccdeb721a0acfbcaa"
+    },
+    {
+      "ebook_id": "10072",
+      "doc_id": "pg10072",
+      "rel_path": "10072/pg10072.txt",
+      "title": "English Housewifry",
+      "author": "Elizabeth Moxon",
+      "language": "English",
+      "bytes": 357263,
+      "sha256": "247c2f1f928366dbfb1c94d45f8cfd3799e1eda12ed581a866e2cd0c00130d93"
+    },
+    {
+      "ebook_id": "10356",
+      "doc_id": "pg10356",
+      "rel_path": "10356/pg10356.txt",
+      "title": "Travels in Morocco, Volume 2.",
+      "author": "James Richardson",
+      "language": "English",
+      "bytes": 334702,
+      "sha256": "7cb364128cc16e0345a561ccbad40cef4da1a8235cdfe58828bf9ebe7240dae3"
+    },
+    {
+      "ebook_id": "10520",
+      "doc_id": "pg10520",
+      "rel_path": "10520/pg10520.txt",
+      "title": "The Compleat Cook",
+      "author": "W. M.",
+      "language": "English",
+      "bytes": 170908,
+      "sha256": "905d1a498e64669523c3647cf40b2a3181a5d8d9d8bbc8280ed4845731f4a1f0"
+    },
+    {
+      "ebook_id": "11092",
+      "doc_id": "pg11092",
+      "rel_path": "11092/pg11092.txt",
+      "title": "The History of Tom Thumb and Other Stories.",
+      "author": "Anonymous",
+      "language": "English",
+      "bytes": 34082,
+      "sha256": "f0e61f89f2fc127fde903e221cd04ad016b1c9ceed844ac1bf79d4530d49471d"
+    },
+    {
+      "ebook_id": "13986",
+      "doc_id": "pg13986",
+      "rel_path": "13986/pg13986.txt",
+      "title": "Speech of Mr. Cushing, of Massachusetts, on the Right of Petition,",
+      "author": "Caleb Cushing",
+      "language": "English",
+      "bytes": 65413,
+      "sha256": "c09a2f720db21288897f750e51bd13320e4d8de658d7e20e54ffee7a3a744c26"
+    },
+    {
+      "ebook_id": "14268",
+      "doc_id": "pg14268",
+      "rel_path": "14268/pg14268.txt",
+      "title": "Historia Calamitatum",
+      "author": "Peter Abelard",
+      "language": "English",
+      "bytes": 184479,
+      "sha256": "402877c8170bb47a8e698729b4b135f3f59e065ae27891f85aac084aef537c95"
+    },
+    {
+      "ebook_id": "14529",
+      "doc_id": "pg14529",
+      "rel_path": "14529/pg14529.txt",
+      "title": "The Old English Physiologus",
+      "author": "Cynewulf",
+      "language": "English, Old English",
+      "bytes": 53123,
+      "sha256": "8c059ce577f9b187df207ec63e4325b39685bc691c66c4b6a676163a86d05383"
+    },
+    {
+      "ebook_id": "15101",
+      "doc_id": "pg15101",
+      "rel_path": "15101/pg15101.txt",
+      "title": "The Mountain Spring, and Other Poems",
+      "author": "Nancy Rebecca Campbell Glass",
+      "language": "English",
+      "bytes": 65609,
+      "sha256": "a91dc19a2a8e64c764bbe0f24e9df6c74673888ce256f39d2beee4fd00cc9023"
+    },
+    {
+      "ebook_id": "15398",
+      "doc_id": "pg15398",
+      "rel_path": "15398/pg15398.txt",
+      "title": "Narrative of the Life and Adventures of Henry Bibb, an American Slave, Written by Himself",
+      "author": "Henry Bibb",
+      "language": "English",
+      "bytes": 313570,
+      "sha256": "1ad64c8750b66086876de7fab511640ae47e0e78cdf2a2900533f827ab5ff8d3"
+    },
+    {
+      "ebook_id": "15618",
+      "doc_id": "pg15618",
+      "rel_path": "15618/pg15618.txt",
+      "title": "The Loving Ballad of Lord Bateman",
+      "author": "Charles Dickens",
+      "language": "English",
+      "bytes": 38402,
+      "sha256": "25c28a257e1b930d00230b83a656f372156f2fd237fb7a08bce1a686e83b0d33"
+    },
+    {
+      "ebook_id": "16065",
+      "doc_id": "pg16065",
+      "rel_path": "16065/pg16065.txt",
+      "title": "Wise or Otherwise",
+      "author": "Lydia Leavitt",
+      "language": "English",
+      "bytes": 78557,
+      "sha256": "e94068214f38d0afc7abc4fdcea911e13f7293905e6d8e75afe687d96909a532"
+    },
+    {
+      "ebook_id": "16770",
+      "doc_id": "pg16770",
+      "rel_path": "16770/pg16770.txt",
+      "title": "The Adventure of Two Dutch Dolls and a 'Golliwogg'",
+      "author": "Bertha Upton",
+      "language": "English",
+      "bytes": 32633,
+      "sha256": "ed643dc5afae5756834a5bfcf36e22b2f599ade33be239c17c71dc753b8a8062"
+    },
+    {
+      "ebook_id": "17887",
+      "doc_id": "pg17887",
+      "rel_path": "17887/pg17887.txt",
+      "title": "The Green Door",
+      "author": "Mary Eleanor Wilkins Freeman",
+      "language": "English",
+      "bytes": 72048,
+      "sha256": "d737a3506e076666257a6816d6c5d83789ebd5e39e108292a26603764e414abf"
+    },
+    {
+      "ebook_id": "18131",
+      "doc_id": "pg18131",
+      "rel_path": "18131/pg18131.txt",
+      "title": "The Rescue of the Princess Winsome: A Fairy Play for Old and Young",
+      "author": "Annie F. Johnston",
+      "language": "English",
+      "bytes": 48777,
+      "sha256": "ce64c740683a4ac69455eb1e44c62bf208aac128b8630610625381351737d115"
+    },
+    {
+      "ebook_id": "18852",
+      "doc_id": "pg18852",
+      "rel_path": "18852/pg18852.txt",
+      "title": "The Brochure Series of Architectural Illustration, Vol. 01, No. 03, March 1895",
+      "author": "Various",
+      "language": "English",
+      "bytes": 48585,
+      "sha256": "ef14e10c6c5498efccd4befaa996750c4a41768f1c844434b8481ce9da9d9eda"
+    },
+    {
+      "ebook_id": "19238",
+      "doc_id": "pg19238",
+      "rel_path": "19238/pg19238.txt",
+      "title": "Foundations of World Unity",
+      "author": "\u02bbAbdu'l-Bah\u00e1",
+      "language": "English",
+      "bytes": 292228,
+      "sha256": "4cd9c0f4ecfaeeb56430162e628361ca5ae926c9ce2dd5eff64aeccba5419671"
+    },
+    {
+      "ebook_id": "19299",
+      "doc_id": "pg19299",
+      "rel_path": "19299/pg19299.txt",
+      "title": "The Will And Testament of \u2018Abdu'l-Bah\u00e1",
+      "author": "\u02bbAbdu'l-Bah\u00e1",
+      "language": "English",
+      "bytes": 73316,
+      "sha256": "2d72a9d40aed0682fe0bcd7ebf973d8b26ec8adc958741f05820bfe39f71ac51"
+    },
+    {
+      "ebook_id": "20366",
+      "doc_id": "pg20366",
+      "rel_path": "20366/pg20366.txt",
+      "title": "Wonderwings and other Fairy Stories",
+      "author": "Edith Howes",
+      "language": "English",
+      "bytes": 45412,
+      "sha256": "72b5afd67657868c502af6920aac82544fcc151c6fd0420658e03631697d6e12"
+    },
+    {
+      "ebook_id": "20430",
+      "doc_id": "pg20430",
+      "rel_path": "20430/pg20430.txt",
+      "title": "The After-glow of a Great Reign",
+      "author": "Arthur F. Winnington Ingram",
+      "language": "English",
+      "bytes": 77005,
+      "sha256": "36d27f6e93b460037001eb9149eb1574b9962693b969a8a70bdb5093a187c8a2"
+    },
+    {
+      "ebook_id": "21033",
+      "doc_id": "pg21033",
+      "rel_path": "21033/pg21033.txt",
+      "title": "Sketch of the Mythology of the North American Indians",
+      "author": "John Wesley Powell",
+      "language": "English",
+      "bytes": 135479,
+      "sha256": "5d8fb5336b1742c246c2cf48900dcbfb10c107f8eb29f58b2ae78c0023371a82"
+    },
+    {
+      "ebook_id": "22073",
+      "doc_id": "pg22073",
+      "rel_path": "22073/pg22073.txt",
+      "title": "The Repairman",
+      "author": "Harry Harrison",
+      "language": "English",
+      "bytes": 50951,
+      "sha256": "463cf9e9de398369b663e9034b9651672b474128b3e8f9beb08236b4e8157e48"
+    },
+    {
+      "ebook_id": "22143",
+      "doc_id": "pg22143",
+      "rel_path": "22143/pg22143.txt",
+      "title": "The Panama Canal Conflict between Great Britain and the United States of America",
+      "author": "L. Oppenheim",
+      "language": "English",
+      "bytes": 79299,
+      "sha256": "765e740d70d3441bd3c7e200338bf702d390fc3ab396f70009ae933f6fe03be0"
+    },
+    {
+      "ebook_id": "22331",
+      "doc_id": "pg22331",
+      "rel_path": "22331/pg22331.txt",
+      "title": "The Chocolate Soldier",
+      "author": "C. T. Studd",
+      "language": "English",
+      "bytes": 52890,
+      "sha256": "60d811ea1539c5ca27a3d73f6527cb52d8836778b677126a7d3040f9db6ea4a6"
+    },
+    {
+      "ebook_id": "22470",
+      "doc_id": "pg22470",
+      "rel_path": "22470/pg22470.txt",
+      "title": "The Bell Tone",
+      "author": "Edmund Harry Leftwich",
+      "language": "English",
+      "bytes": 30289,
+      "sha256": "47bc9b6889d830d3d4f0c701bbd85671f3911d00a237eead1599df6c562fe5f7"
+    },
+    {
+      "ebook_id": "22539",
+      "doc_id": "pg22539",
+      "rel_path": "22539/pg22539.txt",
+      "title": "Rock A Bye Library: A Book of Fables",
+      "author": "Unknown",
+      "language": "English",
+      "bytes": 29228,
+      "sha256": "2578e903138a2223a37fa81ac0892a0864dd09b7024e20b666c634be88b484eb"
+    },
+    {
+      "ebook_id": "22601",
+      "doc_id": "pg22601",
+      "rel_path": "22601/pg22601.txt",
+      "title": "Hiawatha and the Iroquois Confederation",
+      "author": "Horatio Hale",
+      "language": "English",
+      "bytes": 66442,
+      "sha256": "df57d3ac1efedacf4468d3c5d27a2c756147c7f1c0c6d4509049004dd32687c3"
+    },
+    {
+      "ebook_id": "22707",
+      "doc_id": "pg22707",
+      "rel_path": "22707/pg22707.txt",
+      "title": "Potts's Painless Cure",
+      "author": "Edward Bellamy",
+      "language": "English",
+      "bytes": 69319,
+      "sha256": "c12abd806d7c44d416a3eed1c5fac798161d86c47997c4448dfbdd0c18b65d10"
+    },
+    {
+      "ebook_id": "22895",
+      "doc_id": "pg22895",
+      "rel_path": "22895/pg22895.txt",
+      "title": "The Point of View",
+      "author": "Stanley G. Weinbaum",
+      "language": "English",
+      "bytes": 58631,
+      "sha256": "865914693011317d41b104655e03647542607afa217d1c7f37f9ab0a43bf6c19"
+    },
+    {
+      "ebook_id": "23146",
+      "doc_id": "pg23146",
+      "rel_path": "23146/pg23146.txt",
+      "title": "And All the Earth a Grave",
+      "author": "C. C. MacApp",
+      "language": "English",
+      "bytes": 36435,
+      "sha256": "f70e8aa9bff63673a52bdcafaf6260413ff60cc293aab254d0c83fe32effe7f1"
+    },
+    {
+      "ebook_id": "23359",
+      "doc_id": "pg23359",
+      "rel_path": "23359/pg23359.txt",
+      "title": "Quite So",
+      "author": "Thomas Bailey Aldrich",
+      "language": "English",
+      "bytes": 47597,
+      "sha256": "3cb95a1e65d0182fbec6e02f933aa4837217dd9ff8e455e7010917e7d64e7b16"
+    },
+    {
+      "ebook_id": "23436",
+      "doc_id": "pg23436",
+      "rel_path": "23436/pg23436.txt",
+      "title": "Aladdin or The Wonderful Lamp",
+      "author": "Anonymous",
+      "language": "English",
+      "bytes": 25923,
+      "sha256": "0279c8256f8c217f92490a8afe3b7a9a375faf816c8acef13fdc138ff1510719"
+    },
+    {
+      "ebook_id": "23749",
+      "doc_id": "pg23749",
+      "rel_path": "23749/pg23749.txt",
+      "title": "The Mythological Zoo",
+      "author": "Oliver Herford",
+      "language": "English",
+      "bytes": 32751,
+      "sha256": "518449d2103d754aa04e59da8fec99750900a1a0f0a93e6275783211a5f83957"
+    },
+    {
+      "ebook_id": "23804",
+      "doc_id": "pg23804",
+      "rel_path": "23804/pg23804.txt",
+      "title": "Our Pirate Hoard",
+      "author": "Thomas A. Janvier",
+      "language": "English",
+      "bytes": 69789,
+      "sha256": "e67090f09017753580a846accaa390c8b112e6805a20ddee517df0d5b78d961c"
+    },
+    {
+      "ebook_id": "23931",
+      "doc_id": "pg23931",
+      "rel_path": "23931/pg23931.txt",
+      "title": "Instinct",
+      "author": "George O. Smith",
+      "language": "English",
+      "bytes": 47119,
+      "sha256": "b84da31f6eec030b0ec96b65620fb98c34f5257c49d69ae292eb07f48f823f06"
+    },
+    {
+      "ebook_id": "24161",
+      "doc_id": "pg24161",
+      "rel_path": "24161/pg24161.txt",
+      "title": "All Day September",
+      "author": "Roger Kuykendall",
+      "language": "English",
+      "bytes": 52790,
+      "sha256": "4c80dbed298deb228dd9ef78d4a209aa9e995ae1142547c9db47ddfe00052f08"
+    },
+    {
+      "ebook_id": "24195",
+      "doc_id": "pg24195",
+      "rel_path": "24195/pg24195.txt",
+      "title": "History of the 159th Regiment, N.Y.S.V.",
+      "author": "Edward Duffy",
+      "language": "English",
+      "bytes": 65518,
+      "sha256": "909b106f158a9ffff3cfd0b28f55b32a4f8000de9775d399b75e3f5b431aa763"
+    },
+    {
+      "ebook_id": "24290",
+      "doc_id": "pg24290",
+      "rel_path": "24290/pg24290.txt",
+      "title": "PRoblem",
+      "author": "Alan Edward Nourse",
+      "language": "English",
+      "bytes": 48749,
+      "sha256": "e775c731418e28166873b4dd2851d3d6821d39206ac588b86e0eca7175275796"
+    },
+    {
+      "ebook_id": "24469",
+      "doc_id": "pg24469",
+      "rel_path": "24469/pg24469.txt",
+      "title": "The Supplies for the Confederate Army,",
+      "author": "Caleb Huse",
+      "language": "English",
+      "bytes": 88291,
+      "sha256": "06df43b075229158158cf50bd126bbe3dcef97f66391423de09c27db10972066"
+    },
+    {
+      "ebook_id": "24633",
+      "doc_id": "pg24633",
+      "rel_path": "24633/pg24633.txt",
+      "title": "Early Double Monasteries",
+      "author": "Constance Stoney",
+      "language": "English",
+      "bytes": 64097,
+      "sha256": "e50f29775aff42ecb15e2b5a579cea6c6b5ee6389851d107fe2b7e6d117867e2"
+    },
+    {
+      "ebook_id": "24752",
+      "doc_id": "pg24752",
+      "rel_path": "24752/pg24752.txt",
+      "title": "Achenwall's Observations on North America",
+      "author": "Gottfried Achenwall",
+      "language": "English",
+      "bytes": 59182,
+      "sha256": "3163611c2948a0d15110514791eb132c8e0d8f11c68bd2fbd4a454e47e7f45b7"
+    },
+    {
+      "ebook_id": "25078",
+      "doc_id": "pg25078",
+      "rel_path": "25078/pg25078.txt",
+      "title": "No Moving Parts",
+      "author": "Murray F. Yaco",
+      "language": "English",
+      "bytes": 58316,
+      "sha256": "7af6ec1c1f9af68a53db5b8c78cece203eb76e126a747c7295c6a618564a0995"
+    },
+    {
+      "ebook_id": "25416",
+      "doc_id": "pg25416",
+      "rel_path": "25416/pg25416.txt",
+      "title": "The Abenaki Indians",
+      "author": "Frederic Kidder",
+      "language": "English",
+      "bytes": 67744,
+      "sha256": "1b6ae3e1e4a9bea360c64be62584f96889c7d7eeb077c6403effd9dfdbae9293"
+    },
+    {
+      "ebook_id": "26021",
+      "doc_id": "pg26021",
+      "rel_path": "26021/pg26021.txt",
+      "title": "Sioux Indian Courts",
+      "author": "Doane Robinson",
+      "language": "English",
+      "bytes": 49664,
+      "sha256": "01cf08c27d559a700faabc6bdea8eb90de8b8a5c0cbc9a9904dfb94e27804941"
+    },
+    {
+      "ebook_id": "26129",
+      "doc_id": "pg26129",
+      "rel_path": "26129/pg26129.txt",
+      "title": "John Hus: A brief story of the life of a martyr",
+      "author": "William Dallmann",
+      "language": "English",
+      "bytes": 68931,
+      "sha256": "34ee8aa850c7b0758f1e68f22335b9ef99515e935631f5efb0616ddb67a81882"
+    },
+    {
+      "ebook_id": "26204",
+      "doc_id": "pg26204",
+      "rel_path": "26204/pg26204.txt",
+      "title": "A Letter from the Lord Bishop of London, to the Clergy and People of London and Westminster; On Occasion of the Late Earthquakes",
+      "author": "Thomas Sherlock",
+      "language": "English",
+      "bytes": 42483,
+      "sha256": "8a429622f04aa4aeac62727794f822bcd7d7f48c44729b6e49f996b9c8b59b02"
+    },
+    {
+      "ebook_id": "26867",
+      "doc_id": "pg26867",
+      "rel_path": "26867/pg26867.txt",
+      "title": "John Jones's Dollar",
+      "author": "Harry Stephen Keeler",
+      "language": "English",
+      "bytes": 44579,
+      "sha256": "44e645725af04a076b8c883c991d246a69f76075b1ef8e6137a10c2950850901"
+    },
+    {
+      "ebook_id": "26917",
+      "doc_id": "pg26917",
+      "rel_path": "26917/pg26917.txt",
+      "title": "Zehru of Xollar",
+      "author": "Hal K. Wells",
+      "language": "English",
+      "bytes": 71326,
+      "sha256": "e9811bed9a2b1f8a2bd5bcd2c3e5e0acc03a57554760e2bf6eb6bd1115d6ccbb"
+    },
+    {
+      "ebook_id": "27307",
+      "doc_id": "pg27307",
+      "rel_path": "27307/pg27307.txt",
+      "title": "The Last American",
+      "author": "John Ames Mitchell",
+      "language": "English",
+      "bytes": 79541,
+      "sha256": "37f82b74256f11867dd171999e69fa6dbc085d13534df3e2fa497023ef810154"
+    },
+    {
+      "ebook_id": "28338",
+      "doc_id": "pg28338",
+      "rel_path": "28338/pg28338.txt",
+      "title": "The Education of Children",
+      "author": "Desiderius Erasmus",
+      "language": "English",
+      "bytes": 166679,
+      "sha256": "4c981660ed376ab0745f9e417c2e5689de57114554f521a7b15f4f223155db38"
+    },
+    {
+      "ebook_id": "28460",
+      "doc_id": "pg28460",
+      "rel_path": "28460/pg28460.txt",
+      "title": "Bolden's Pets",
+      "author": "F. L. Wallace",
+      "language": "English",
+      "bytes": 59423,
+      "sha256": "61495300dc7922038562fe62ade3f32c5777c335232de7c95600fc7def41bad1"
+    },
+    {
+      "ebook_id": "28667",
+      "doc_id": "pg28667",
+      "rel_path": "28667/pg28667.txt",
+      "title": "Genghis Khan, Makers of History Series",
+      "author": "Jacob Abbott",
+      "language": "English",
+      "bytes": 404947,
+      "sha256": "5c7c0970bff37d104281f8a41e594519e94a1410f0ee9f248ca858a46df0194c"
+    },
+    {
+      "ebook_id": "28698",
+      "doc_id": "pg28698",
+      "rel_path": "28698/pg28698.txt",
+      "title": "The Crystal Crypt",
+      "author": "Philip K. Dick",
+      "language": "English",
+      "bytes": 63340,
+      "sha256": "78537c256bcc21769a99867ba47eba97e92b072d54b74a4844133691f4a1e524"
+    },
+    {
+      "ebook_id": "28771",
+      "doc_id": "pg28771",
+      "rel_path": "28771/pg28771.txt",
+      "title": "Child Maidelvold, and Other Ballads",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 35313,
+      "sha256": "570b136df5072d80ea66c0b438543e5bec29fb9f0535b6723bece847a717545a"
+    },
+    {
+      "ebook_id": "28879",
+      "doc_id": "pg28879",
+      "rel_path": "28879/pg28879.txt",
+      "title": "A Popular History of France from the Earliest Times",
+      "author": "Fran\u00e7ois Guizot",
+      "language": "English",
+      "bytes": 36568,
+      "sha256": "ccac2f7abede83727355dfea64c33de444d694514ddf168ae2a4384d0024f7f7"
+    },
+    {
+      "ebook_id": "28924",
+      "doc_id": "pg28924",
+      "rel_path": "28924/pg28924.txt",
+      "title": "Collector's Item",
+      "author": "Robert F. Young",
+      "language": "English",
+      "bytes": 28404,
+      "sha256": "dd6365bf756c74542a7c5dee2bdc086c3b2d18a55cb622a300ba2293501bbfba"
+    },
+    {
+      "ebook_id": "28986",
+      "doc_id": "pg28986",
+      "rel_path": "28986/pg28986.txt",
+      "title": "Young Swaigder; or, The Force of Runes, and Other Ballads",
+      "author": "George Borrow",
+      "language": "English",
+      "bytes": 35087,
+      "sha256": "896b64d1db2ea2f737a17e22669d4178eb930b1e5589a339868719ae843ef2d3"
+    },
+    {
+      "ebook_id": "29038",
+      "doc_id": "pg29038",
+      "rel_path": "29038/pg29038.txt",
+      "title": "In the Orbit of Saturn",
+      "author": "Roman Frederick Starzl",
+      "language": "English",
+      "bytes": 76043,
+      "sha256": "3fd360899064cf95b2b1dae2ec2637d714b75bf23d9825b70101694fcede5422"
+    },
+    {
+      "ebook_id": "29170",
+      "doc_id": "pg29170",
+      "rel_path": "29170/pg29170.txt",
+      "title": "The Hoofer",
+      "author": "Walter M. Miller",
+      "language": "English",
+      "bytes": 42895,
+      "sha256": "3d99e29d0a47399409daf89c33230b62f8adf339da8a2c24dfc6c0673c58c698"
+    },
+    {
+      "ebook_id": "29204",
+      "doc_id": "pg29204",
+      "rel_path": "29204/pg29204.txt",
+      "title": "Arm of the Law",
+      "author": "Harry Harrison",
+      "language": "English",
+      "bytes": 56580,
+      "sha256": "c8529efc86c276f5a5b1e41d52cfd7a77f37810af6a379e3d177d634c3f270ca"
+    },
+    {
+      "ebook_id": "29242",
+      "doc_id": "pg29242",
+      "rel_path": "29242/pg29242.txt",
+      "title": "Made in Tanganyika",
+      "author": "Carl Jacobi",
+      "language": "English",
+      "bytes": 46693,
+      "sha256": "5aa91a5e074491a166292c2a481f81ee14cec3ceddfa2e5ea2f8d8024d7a0d94"
+    },
+    {
+      "ebook_id": "29350",
+      "doc_id": "pg29350",
+      "rel_path": "29350/pg29350.txt",
+      "title": "The Ancient Monuments of North and South America, 2nd ed.",
+      "author": "C. S. Rafinesque",
+      "language": "English",
+      "bytes": 67749,
+      "sha256": "3499b4a772602482bc34039e6cc059157a4b820aa5e50f4b5ce1ebf61c3cbfd3"
+    },
+    {
+      "ebook_id": "29455",
+      "doc_id": "pg29455",
+      "rel_path": "29455/pg29455.txt",
+      "title": "Invasion",
+      "author": "Murray Leinster",
+      "language": "English",
+      "bytes": 78090,
+      "sha256": "948f875a8d36de3c37e1f1e8ee66dcd3ed3996b82261ee3331adb5c06846224f"
+    },
+    {
+      "ebook_id": "29460",
+      "doc_id": "pg29460",
+      "rel_path": "29460/pg29460.txt",
+      "title": "The Electoral Votes of 1876",
+      "author": "David Dudley Field",
+      "language": "English",
+      "bytes": 78194,
+      "sha256": "e61e44e67920ee6fbdb6adf6c5596a13c26f52cff99a70c161c2b409f408ac46"
+    },
+    {
+      "ebook_id": "29492",
+      "doc_id": "pg29492",
+      "rel_path": "29492/pg29492.txt",
+      "title": "Old Rambling House",
+      "author": "Frank Herbert",
+      "language": "English",
+      "bytes": 35654,
+      "sha256": "547bc94edcfbf6fa060898a8e0241fe037c78ec3b9c0fe084d8719a3f710ede4"
+    },
+    {
+      "ebook_id": "29579",
+      "doc_id": "pg29579",
+      "rel_path": "29579/pg29579.txt",
+      "title": "Watchbird",
+      "author": "Robert Sheckley",
+      "language": "English",
+      "bytes": 63882,
+      "sha256": "4126046c0278aed4197e7770bc67be007884fd6bc282d0877c46aed16ac8f19f"
+    },
+    {
+      "ebook_id": "29619",
+      "doc_id": "pg29619",
+      "rel_path": "29619/pg29619.txt",
+      "title": "The Altar at Midnight",
+      "author": "C. M. Kornbluth",
+      "language": "English",
+      "bytes": 34939,
+      "sha256": "cc661436da70ae601d054a155f26a9874f0d9e62e86a1e67f9831a1ee6f97c70"
+    },
+    {
+      "ebook_id": "29793",
+      "doc_id": "pg29793",
+      "rel_path": "29793/pg29793.txt",
+      "title": "The Hohokam Dig",
+      "author": "Theodore Pratt",
+      "language": "English",
+      "bytes": 46220,
+      "sha256": "6c6b1889ff27b6aadb97198a6c70780328863e704d372a743b7c8dfa3037c2b0"
+    },
+    {
+      "ebook_id": "29989",
+      "doc_id": "pg29989",
+      "rel_path": "29989/pg29989.txt",
+      "title": "The Outbreak of Peace",
+      "author": "H. B. Fyfe",
+      "language": "English",
+      "bytes": 30352,
+      "sha256": "08652d14ef2b974cb4d6907783a1a5f9d408852968df5585b4ce9b446e44617e"
+    },
+    {
+      "ebook_id": "30029",
+      "doc_id": "pg30029",
+      "rel_path": "30029/pg30029.txt",
+      "title": "Lost in Translation",
+      "author": "Laurence M. Janifer",
+      "language": "English",
+      "bytes": 45787,
+      "sha256": "32324c54da7c8667065552e7a74deee350ae1039de3a841a79a671b16dac8c51"
+    },
+    {
+      "ebook_id": "30260",
+      "doc_id": "pg30260",
+      "rel_path": "30260/pg30260.txt",
+      "title": "A New Doglike Carnivore, Genus Cynarctus, From the Clarendonian, Pliocene, of Texas",
+      "author": "E. Raymond Hall",
+      "language": "English",
+      "bytes": 25848,
+      "sha256": "358e920d0668a7b72aa14c7b0576d034924c09e62534654899e4d80bcf5be7fd"
+    },
+    {
+      "ebook_id": "30379",
+      "doc_id": "pg30379",
+      "rel_path": "30379/pg30379.txt",
+      "title": "Field Trip",
+      "author": "Gene Hunter",
+      "language": "English",
+      "bytes": 26585,
+      "sha256": "5297dcb010507599fdb4d96dcb2b5c9bed142467d572e74b27a1b9180c8f1524"
+    },
+    {
+      "ebook_id": "30475",
+      "doc_id": "pg30475",
+      "rel_path": "30475/pg30475.txt",
+      "title": "With a Vengeance",
+      "author": "J. B. Woodley",
+      "language": "English",
+      "bytes": 36048,
+      "sha256": "f5e437175eaadd141de551d541146148d7afff30c5714797690f6869d0868e1d"
+    },
+    {
+      "ebook_id": "30526",
+      "doc_id": "pg30526",
+      "rel_path": "30526/pg30526.txt",
+      "title": "Illustrations of The Book of Job",
+      "author": "William Blake",
+      "language": "English",
+      "bytes": 31285,
+      "sha256": "ea1840232a690bb9739b075a1865b058451d558511a4a198973a7cbc5af50461"
+    },
+    {
+      "ebook_id": "30820",
+      "doc_id": "pg30820",
+      "rel_path": "30820/pg30820.txt",
+      "title": "If Your Baby Must Travel in Wartime",
+      "author": "United States. Children's Bureau",
+      "language": "English",
+      "bytes": 45005,
+      "sha256": "9149b1e1c64e2e328a075c076d01bcc173e4a7df16bd852bd8088751de25f9ef"
+    },
+    {
+      "ebook_id": "31018",
+      "doc_id": "pg31018",
+      "rel_path": "31018/pg31018.txt",
+      "title": "A Farmer's Wife: The Story of Ruth",
+      "author": "James Hartwell Willard",
+      "language": "English",
+      "bytes": 38207,
+      "sha256": "f99953edc6c46874e95bba4c93def0dc7cec0f7278b59c75a54d45e3cda0bc9a"
+    },
+    {
+      "ebook_id": "31174",
+      "doc_id": "pg31174",
+      "rel_path": "31174/pg31174.txt",
+      "title": "The Planet with No Nightmare",
+      "author": "Jim Harmon",
+      "language": "English",
+      "bytes": 60423,
+      "sha256": "245ab19e32dbf6735f9d7a7867a4fff32ceb90111394f226abcde0cd4b0f7bc3"
+    },
+    {
+      "ebook_id": "31256",
+      "doc_id": "pg31256",
+      "rel_path": "31256/pg31256.txt",
+      "title": "How the Black St. Domingo Legion Saved the Patriot Army in the Siege of Savannah, 1779",
+      "author": "T. G. Steward",
+      "language": "English",
+      "bytes": 52181,
+      "sha256": "4bca7b0544ab7e3ac80d9ba48eb477a76b79390cace1150d02b4be6b9b907e7c"
+    },
+    {
+      "ebook_id": "31328",
+      "doc_id": "pg31328",
+      "rel_path": "31328/pg31328.txt",
+      "title": "The Early Negro Convention Movement",
+      "author": "John Wesley Cromwell",
+      "language": "English",
+      "bytes": 63910,
+      "sha256": "ef6fe637e9a082ad82015b48f1754e30ed1339663146fc4eb0220d11d4dcd02c"
+    },
+    {
+      "ebook_id": "31357",
+      "doc_id": "pg31357",
+      "rel_path": "31357/pg31357.txt",
+      "title": "The Ultroom Error",
+      "author": "Jerry Sohl",
+      "language": "English",
+      "bytes": 44849,
+      "sha256": "00a7be55f3f2c180d3aaab08024e70ddfc44740de4fcf3ca910806be8a601cea"
+    },
+    {
+      "ebook_id": "31735",
+      "doc_id": "pg31735",
+      "rel_path": "31735/pg31735.txt",
+      "title": "The Psilent Partner",
+      "author": "Edward S. Staub",
+      "language": "English",
+      "bytes": 66325,
+      "sha256": "0060eed1666a7613ec375466bfa811ac01eb7ef8288bccba65e2139486a35be5"
+    },
+    {
+      "ebook_id": "31767",
+      "doc_id": "pg31767",
+      "rel_path": "31767/pg31767.txt",
+      "title": "The Peacemaker",
+      "author": "Alfred Coppel",
+      "language": "English",
+      "bytes": 45808,
+      "sha256": "698b97e81d2e4ff96b8657b9a9fa977fe2efdefc686cff23e9a0fbacdcc1d771"
+    },
+    {
+      "ebook_id": "31932",
+      "doc_id": "pg31932",
+      "rel_path": "31932/pg31932.txt",
+      "title": "Contamination Crew",
+      "author": "Alan Edward Nourse",
+      "language": "English",
+      "bytes": 54622,
+      "sha256": "008d77992d9dd6d0ac7f2dff9552f79b7ec2e51870fc0ea021798be8fbb29e13"
+    },
+    {
+      "ebook_id": "32011",
+      "doc_id": "pg32011",
+      "rel_path": "32011/pg32011.txt",
+      "title": "Special Delivery",
+      "author": "Damon Knight",
+      "language": "English",
+      "bytes": 61113,
+      "sha256": "092f60f90d6effc7ff187df875e0e1b17570c1145027f2bcd63817533f573338"
+    },
+    {
+      "ebook_id": "32036",
+      "doc_id": "pg32036",
+      "rel_path": "32036/pg32036.txt",
+      "title": "The Unprotected Species",
+      "author": "Melvin Sturgis",
+      "language": "English",
+      "bytes": 71871,
+      "sha256": "6b2289a3204e491d0ef8cad2a1e10cea9815b7fcaa1aa91715ee4d6c21656be4"
+    },
+    {
+      "ebook_id": "32104",
+      "doc_id": "pg32104",
+      "rel_path": "32104/pg32104.txt",
+      "title": "Turning Point",
+      "author": "Alfred Coppel",
+      "language": "English",
+      "bytes": 49120,
+      "sha256": "3a9e0bc04ba09106e7f6ecc28907179a76b493c7923aaeadad3e7c8b7722ce58"
+    },
+    {
+      "ebook_id": "32134",
+      "doc_id": "pg32134",
+      "rel_path": "32134/pg32134.txt",
+      "title": "The Dictator",
+      "author": "Stephen Marlowe",
+      "language": "English",
+      "bytes": 48630,
+      "sha256": "a8ca4d2563e4991f0f16ba46ed935548cbc1b3bce5579ae419be3c9dd10ef29f"
+    },
+    {
+      "ebook_id": "32290",
+      "doc_id": "pg32290",
+      "rel_path": "32290/pg32290.txt",
+      "title": "A Letter to a Gentleman in the Country, from His Friend in London",
+      "author": "Anonymous",
+      "language": "English",
+      "bytes": 56254,
+      "sha256": "b9190170e6c7f4e2c788773d030802a0a644fca0e5c7c8b6a456de9c1baef9f5"
+    },
+    {
+      "ebook_id": "32434",
+      "doc_id": "pg32434",
+      "rel_path": "32434/pg32434.txt",
+      "title": "All In The Mind",
+      "author": "Gene L. Henderson",
+      "language": "English",
+      "bytes": 60523,
+      "sha256": "86e0e53812b422f504c0ca79d133b459925eb48c45efa3806da20d7593cafd5b"
+    },
+    {
+      "ebook_id": "32470",
+      "doc_id": "pg32470",
+      "rel_path": "32470/pg32470.txt",
+      "title": "Isle of the Undead",
+      "author": "Lloyd Arthur Eshbach",
+      "language": "English",
+      "bytes": 79176,
+      "sha256": "f6bfa44b5c1f45fc0d59972bd2188352b9773f5c0a21708b67cfa4f9fea9fb8c"
+    },
+    {
+      "ebook_id": "32580",
+      "doc_id": "pg32580",
+      "rel_path": "32580/pg32580.txt",
+      "title": "The Golgotha Dancers",
+      "author": "Manly Wade Wellman",
+      "language": "English",
+      "bytes": 41148,
+      "sha256": "0e5b091086cb3b0e6a05861454c76c2784108f3ac56dcb252fbce5abfc6fda96"
+    },
+    {
+      "ebook_id": "32631",
+      "doc_id": "pg32631",
+      "rel_path": "32631/pg32631.txt",
+      "title": "Restricted Tool",
+      "author": "Malcolm B. Morehart",
+      "language": "English",
+      "bytes": 32735,
+      "sha256": "69c8fdd28dc2f5129641967825cbeb6a1dd101ad52147858b191fbcf78af092b"
+    },
+    {
+      "ebook_id": "32654",
+      "doc_id": "pg32654",
+      "rel_path": "32654/pg32654.txt",
+      "title": "Project Hush",
+      "author": "William Tenn",
+      "language": "English",
+      "bytes": 34393,
+      "sha256": "d636b33837d1968fefb541f40a19bdcf305f8ca5a57a576a0ecf82dbca2c0f85"
+    },
+    {
+      "ebook_id": "32782",
+      "doc_id": "pg32782",
+      "rel_path": "32782/pg32782.txt",
+      "title": "Success Story",
+      "author": "Robert Turner",
+      "language": "English",
+      "bytes": 29752,
+      "sha256": "46379df6d73ef85a14d6c2f9eaed701490f963f821dde3301ad4f9babfd8a168"
+    },
+    {
+      "ebook_id": "32827",
+      "doc_id": "pg32827",
+      "rel_path": "32827/pg32827.txt",
+      "title": "Think Yourself to Death",
+      "author": "Stephen Marlowe",
+      "language": "English",
+      "bytes": 62360,
+      "sha256": "44d109c0a2d72cab4748266161dac833accbd730f4237c34bbe7b4fe32647b1f"
+    },
+    {
+      "ebook_id": "32853",
+      "doc_id": "pg32853",
+      "rel_path": "32853/pg32853.txt",
+      "title": "In the Cards",
+      "author": "Alan Cogan",
+      "language": "English",
+      "bytes": 59897,
+      "sha256": "89bebbfc281993060639642912563324964954cdcdfaa35a7cc8479b2667b4c2"
+    },
+    {
+      "ebook_id": "33374",
+      "doc_id": "pg33374",
+      "rel_path": "33374/pg33374.txt",
+      "title": "Wake (First 25,000 words)",
+      "author": "Robert J. Sawyer",
+      "language": "English",
+      "bytes": 20470,
+      "sha256": "8918df689638a0e73db232a0feac7bd978482a91c9bb363fb7443901b9dd8807"
+    },
+    {
+      "ebook_id": "33825",
+      "doc_id": "pg33825",
+      "rel_path": "33825/pg33825.txt",
+      "title": "An Atheist Manifesto",
+      "author": "Joseph Lewis",
+      "language": "English",
+      "bytes": 67413,
+      "sha256": "751867dbcdefbc837d726e4873a128ee6e4bc7976d0320dc8975d981a8de2b82"
+    },
+    {
+      "ebook_id": "33934",
+      "doc_id": "pg33934",
+      "rel_path": "33934/pg33934.txt",
+      "title": "She Knew He Was Coming",
+      "author": "Kris Neville",
+      "language": "English",
+      "bytes": 48552,
+      "sha256": "fd2565cbd70341c120f3384c696814d6a4db9862ee516faf76bc1c17cd502efe"
+    },
+    {
+      "ebook_id": "34283",
+      "doc_id": "pg34283",
+      "rel_path": "34283/pg34283.txt",
+      "title": "History of Modern Philosophy",
+      "author": "Alfred William Benn",
+      "language": "English",
+      "bytes": 277033,
+      "sha256": "408d0c7fb2a2327e16700c2c579faf2df46dcba3380fa629063b0f4ee32714d3"
+    },
+    {
+      "ebook_id": "35581",
+      "doc_id": "pg35581",
+      "rel_path": "35581/pg35581.txt",
+      "title": "Personal Recollections of Chickamauga",
+      "author": "James R. Carnahan",
+      "language": "English",
+      "bytes": 58164,
+      "sha256": "6868585125fbce4b509840bed636375da8d4ab1ec3a0e1996b382ad1e302854c"
+    },
+    {
+      "ebook_id": "35907",
+      "doc_id": "pg35907",
+      "rel_path": "35907/pg35907.txt",
+      "title": "Love, Worship and Death: Some Renderings from the Greek Anthology",
+      "author": "Rennell Rodd",
+      "language": "English",
+      "bytes": 52765,
+      "sha256": "586231e8665db933e949ecfccfb01b21da0fe1803ddfe4ed34232398f68e1e34"
+    },
+    {
+      "ebook_id": "36059",
+      "doc_id": "pg36059",
+      "rel_path": "36059/pg36059.txt",
+      "title": "Lachesis Lapponica; Or, A Tour in Lapland, Volume 2",
+      "author": "Carl von Linn\u00e9",
+      "language": "English",
+      "bytes": 300736,
+      "sha256": "3d8156c74bbc242eaac5c267eca5edbb3c9abc55a0c0f09c9d92f78a01271a9f"
+    },
+    {
+      "ebook_id": "36224",
+      "doc_id": "pg36224",
+      "rel_path": "36224/pg36224.txt",
+      "title": "Notes on the Kiowa Sun Dance",
+      "author": "Leslie Spier",
+      "language": "English",
+      "bytes": 71057,
+      "sha256": "b869dea3358874ecff678d55e724b19d1a8d68d7bd2e74756bf236c384a79251"
+    },
+    {
+      "ebook_id": "36798",
+      "doc_id": "pg36798",
+      "rel_path": "36798/pg36798.txt",
+      "title": "The Limits of Atheism; Or, Why Should Sceptics Be Outlaws?",
+      "author": "George Jacob Holyoake",
+      "language": "English",
+      "bytes": 62161,
+      "sha256": "1ccfc65fc7c24cb99e246d83ba51ef52494c2712bd6966473581f9b3ef4bc297"
+    },
+    {
+      "ebook_id": "37048",
+      "doc_id": "pg37048",
+      "rel_path": "37048/pg37048.txt",
+      "title": "A Caution to the Directors of the East-India Company",
+      "author": "Anonymous",
+      "language": "English",
+      "bytes": 61430,
+      "sha256": "e25a456f74f3c394714878f4a29b1170f3e2566ea7a6c1a960f5c34bb2560f15"
+    },
+    {
+      "ebook_id": "37213",
+      "doc_id": "pg37213",
+      "rel_path": "37213/pg37213.txt",
+      "title": "Reincarnations",
+      "author": "James Stephens",
+      "language": "English",
+      "bytes": 49633,
+      "sha256": "4accba912e13d003eabc6785b621345859885d309c4ee9e121ca9497a3aec310"
+    },
+    {
+      "ebook_id": "38716",
+      "doc_id": "pg38716",
+      "rel_path": "38716/pg38716.txt",
+      "title": "Slavery and the Constitution",
+      "author": "William I. Bowditch",
+      "language": "English",
+      "bytes": 360643,
+      "sha256": "a4e14555facdfdd55c70dc5757534586218ccd15d1ade506ccd7aa9f28c5ac27"
+    },
+    {
+      "ebook_id": "38859",
+      "doc_id": "pg38859",
+      "rel_path": "38859/pg38859.txt",
+      "title": "Civil War Experiences, 1862-1865",
+      "author": "Edward Mott Robbins",
+      "language": "English",
+      "bytes": 72919,
+      "sha256": "1c7059901ca6db8cb98cd3498c32c795cfe94ee2f6b321b7707ddb4156349a55"
+    },
+    {
+      "ebook_id": "39455",
+      "doc_id": "pg39455",
+      "rel_path": "39455/pg39455.txt",
+      "title": "Is Life Worth Living Without Immortality?",
+      "author": "M. M. Mangasarian",
+      "language": "English",
+      "bytes": 72877,
+      "sha256": "8f2810b401caf1d83c5e6599bef9868a1fb3d7c275a98220391333ace0bcb6fa"
+    },
+    {
+      "ebook_id": "40428",
+      "doc_id": "pg40428",
+      "rel_path": "40428/pg40428.txt",
+      "title": "A Sermon, Delivered Before His Excellency Edward Everett, Governor, His Honor George Hull, Lieutenant Governor, the Honorable Council, and the Legislature of Massachusetts, on the Anniversary Election, January 2, 1839",
+      "author": "Mark Hopkins",
+      "language": "English",
+      "bytes": 68252,
+      "sha256": "48e09d8e66b9056d726ef302ff0f4ffcc26a12ad19fee78786654b73487de9df"
+    },
+    {
+      "ebook_id": "40969",
+      "doc_id": "pg40969",
+      "rel_path": "40969/pg40969.txt",
+      "title": "The Mating of the Moons",
+      "author": "Bryce Walton",
+      "language": "English",
+      "bytes": 53400,
+      "sha256": "7a239387bde58dda9dc444355b51d6e0aca8dc886677545ef8dda3a0d1cda26f"
+    },
+    {
+      "ebook_id": "44327",
+      "doc_id": "pg44327",
+      "rel_path": "44327/pg44327.txt",
+      "title": "The Beggar's Purse: A Fairy Tale of Familiar Finance",
+      "author": "Samuel Hopkins Adams",
+      "language": "English",
+      "bytes": 57415,
+      "sha256": "7d46d26652c94adb6ac05cbebc08f4b73ab8b10f43419699d347c819f887acf2"
+    },
+    {
+      "ebook_id": "45067",
+      "doc_id": "pg45067",
+      "rel_path": "45067/pg45067.txt",
+      "title": "New House That Jack Built. An Original American Version",
+      "author": "L. Whitehead",
+      "language": "English",
+      "bytes": 31349,
+      "sha256": "377a0c8e2efb2567c2649cc8ea7dae40f8177a6aab95651dcc26534b9b08b365"
+    },
+    {
+      "ebook_id": "45288",
+      "doc_id": "pg45288",
+      "rel_path": "45288/pg45288.txt",
+      "title": "Jack and the Bean-Stalk: English Hexameters",
+      "author": "Baron Hallam Tennyson Tennyson",
+      "language": "English",
+      "bytes": 33710,
+      "sha256": "397753bc7aaefe8a292d2555a1f8e7c929d01731f9b9b2ab47ace8142d9a99e4"
+    },
+    {
+      "ebook_id": "46616",
+      "doc_id": "pg46616",
+      "rel_path": "46616/pg46616.txt",
+      "title": "The Fantasy Fan, February 1934",
+      "author": "Various",
+      "language": "English",
+      "bytes": 68272,
+      "sha256": "7489d98db62d8f40aa61d4f6f5ff48b436e80ebf2d3f698ec7edbf2e4383a7ad"
+    },
+    {
+      "ebook_id": "46786",
+      "doc_id": "pg46786",
+      "rel_path": "46786/pg46786.txt",
+      "title": "Why I Believe in Poverty as the Richest Experience That Can Come to a Boy",
+      "author": "Edward William Bok",
+      "language": "English",
+      "bytes": 30998,
+      "sha256": "b9eadf8ddc8ea8f8458c73231d1ef10168b7b3ecf8637c2c31a46ff9ba942879"
+    },
+    {
+      "ebook_id": "47506",
+      "doc_id": "pg47506",
+      "rel_path": "47506/pg47506.txt",
+      "title": "The Coming of the Fairies",
+      "author": "Arthur Conan Doyle",
+      "language": "English",
+      "bytes": 222332,
+      "sha256": "bf4e73f86aea483cee80eb780979b9bb9990c29a82821834d20d7119255f99bb"
+    },
+    {
+      "ebook_id": "48370",
+      "doc_id": "pg48370",
+      "rel_path": "48370/pg48370.txt",
+      "title": "A sermon preach'd before the Right Honourable the Lord-Mayor : the aldermen and citizens of London",
+      "author": "Andrew Snape",
+      "language": "English",
+      "bytes": 62084,
+      "sha256": "c9236f2d03d3744143b6e00eb1c11f11d92387e45ba80bc3a2f179f4289d101f"
+    },
+    {
+      "ebook_id": "49014",
+      "doc_id": "pg49014",
+      "rel_path": "49014/pg49014.txt",
+      "title": "Reminiscences of the Nineteenth Massachusetts Regiment",
+      "author": "John G. B. Adams",
+      "language": "English",
+      "bytes": 334894,
+      "sha256": "4b62e7208ca7e9d341252b3799eb9004bd4bd014ce35ada01d297414011a760b"
+    },
+    {
+      "ebook_id": "49326",
+      "doc_id": "pg49326",
+      "rel_path": "49326/pg49326.txt",
+      "title": "The Osage tribe, two versions of the child-naming rite",
+      "author": "Francis La Flesche",
+      "language": "English",
+      "bytes": 375016,
+      "sha256": "efc72693c49ff4d54cf37d1779553cd7761d8e15aa51bf2a3cb11c6b41d50a04"
+    },
+    {
+      "ebook_id": "49639",
+      "doc_id": "pg49639",
+      "rel_path": "49639/pg49639.txt",
+      "title": "The Mentor: Game Animals of America, Vol. 4, Num. 13, Serial No. 113, August 15, 1916",
+      "author": "William T. Hornaday",
+      "language": "English",
+      "bytes": 79924,
+      "sha256": "72207b32f899a600733fc3201c028f6d4e4d86dfacdd2af79be45a226f7b4be0"
+    },
+    {
+      "ebook_id": "49779",
+      "doc_id": "pg49779",
+      "rel_path": "49779/pg49779.txt",
+      "title": "Publicity Stunt",
+      "author": "Robert Moore Williams",
+      "language": "English",
+      "bytes": 51444,
+      "sha256": "4b7d0e21c119d0b6046312c40f134ee5b9193e28a67ee0d415b94ffc8ee29dad"
+    },
+    {
+      "ebook_id": "49976",
+      "doc_id": "pg49976",
+      "rel_path": "49976/pg49976.txt",
+      "title": "Escape from the Confederacy",
+      "author": "Benjamin F. Hasson",
+      "language": "English",
+      "bytes": 106494,
+      "sha256": "8ba01e024d67f4ac67338883c64a3044e95d125fa7e4605ee4102bd5ccca544a"
+    },
+    {
+      "ebook_id": "50800",
+      "doc_id": "pg50800",
+      "rel_path": "50800/pg50800.txt",
+      "title": "Bimmie Says",
+      "author": "Sydney J. Van Scyoc",
+      "language": "English",
+      "bytes": 38194,
+      "sha256": "fe68bc65f28d94b76150d715cca63e8e74415e8950aa6cee1ee98f88fff78971"
+    },
+    {
+      "ebook_id": "50835",
+      "doc_id": "pg50835",
+      "rel_path": "50835/pg50835.txt",
+      "title": "The Luckiest Man in Denv",
+      "author": "C. M. Kornbluth",
+      "language": "English",
+      "bytes": 46783,
+      "sha256": "4b76cffd0741055f7369236f255a5a4d566bd2d7f2bfb0718bf852385a7af929"
+    },
+    {
+      "ebook_id": "50885",
+      "doc_id": "pg50885",
+      "rel_path": "50885/pg50885.txt",
+      "title": "The Weather on Mercury",
+      "author": "Joseph Samachson",
+      "language": "English",
+      "bytes": 78635,
+      "sha256": "1f46be405fc1d4645418d331ed85c4602dc4c53e1daa15b69e2c7fad8f915781"
+    },
+    {
+      "ebook_id": "50921",
+      "doc_id": "pg50921",
+      "rel_path": "50921/pg50921.txt",
+      "title": "$1,000 a Plate",
+      "author": "Jack McKenty",
+      "language": "English",
+      "bytes": 35725,
+      "sha256": "793152bb12c0f0305c0dc743a3d99fb498c11818c35968980ee2ebe50ebd7db9"
+    },
+    {
+      "ebook_id": "50948",
+      "doc_id": "pg50948",
+      "rel_path": "50948/pg50948.txt",
+      "title": "Of All Possible Worlds",
+      "author": "William Tenn",
+      "language": "English",
+      "bytes": 51999,
+      "sha256": "e566880be2ecb49313a091a5a8632664e2da8fa5905e0633add0dda3089aeb3a"
+    },
+    {
+      "ebook_id": "51046",
+      "doc_id": "pg51046",
+      "rel_path": "51046/pg51046.txt",
+      "title": "...And It Comes Out Here",
+      "author": "Lester Del Rey",
+      "language": "English",
+      "bytes": 47916,
+      "sha256": "7ed27e5de82b5653ec2f8b24a57acded7efdcc97226591a3dc83571cef827fc0"
+    },
+    {
+      "ebook_id": "51074",
+      "doc_id": "pg51074",
+      "rel_path": "51074/pg51074.txt",
+      "title": "Don't Shoot",
+      "author": "Robert Zacks",
+      "language": "English",
+      "bytes": 46127,
+      "sha256": "54779e3f4cef2a65e3b5e8df7d82dfaa08efc81127256cfb8d969c1d533d7b26"
+    },
+    {
+      "ebook_id": "51101",
+      "doc_id": "pg51101",
+      "rel_path": "51101/pg51101.txt",
+      "title": "Nice Girl with 5 Husbands",
+      "author": "Fritz Leiber",
+      "language": "English",
+      "bytes": 46445,
+      "sha256": "a630270b7563418b6310d89d2b0e78a0584b176a34538d8021a271f6cc589f66"
+    },
+    {
+      "ebook_id": "51255",
+      "doc_id": "pg51255",
+      "rel_path": "51255/pg51255.txt",
+      "title": "Chain Reaction",
+      "author": "Boyd Ellanby",
+      "language": "English",
+      "bytes": 47939,
+      "sha256": "f4c1e1329c83df3624f21e1f87567d0d6f701288179062f09056a0ae3bd525c9"
+    },
+    {
+      "ebook_id": "51371",
+      "doc_id": "pg51371",
+      "rel_path": "51371/pg51371.txt",
+      "title": "Slaveholding Weighed in the Balance of Truth, and Its Comparative Guilt Illustrated",
+      "author": "Charles Fitch",
+      "language": "English",
+      "bytes": 78199,
+      "sha256": "8f850e1a811c7f0d3220a2f245de841db783346140ea42b93cd454a4bb1763b9"
+    },
+    {
+      "ebook_id": "51445",
+      "doc_id": "pg51445",
+      "rel_path": "51445/pg51445.txt",
+      "title": "Sordman the Protector",
+      "author": "Tom Purdom",
+      "language": "English",
+      "bytes": 66655,
+      "sha256": "e1bf6d81508a4bc01561df5ad36d638530769ae5cd73b8c52fdd52f2cc268961"
+    },
+    {
+      "ebook_id": "51475",
+      "doc_id": "pg51475",
+      "rel_path": "51475/pg51475.txt",
+      "title": "East in the Morning",
+      "author": "David E. Fisher",
+      "language": "English",
+      "bytes": 45289,
+      "sha256": "2e024a98e800f4d15415dc8d94e302755706fc6282ec93a3f9580a750dc7e5b3"
+    },
+    {
+      "ebook_id": "51668",
+      "doc_id": "pg51668",
+      "rel_path": "51668/pg51668.txt",
+      "title": "Dream World",
+      "author": "R. A. Lafferty",
+      "language": "English",
+      "bytes": 33933,
+      "sha256": "60470919c0e0bdfa3e9cfdf1ad8453d56501ec95207856563f408a557e660f31"
+    },
+    {
+      "ebook_id": "51699",
+      "doc_id": "pg51699",
+      "rel_path": "51699/pg51699.txt",
+      "title": "The God Next Door",
+      "author": "William R. Doede",
+      "language": "English",
+      "bytes": 53094,
+      "sha256": "2f1ac6f29588f6392fccb4ec892128640775f2c79ff422b54c5b6fb334b76861"
+    },
+    {
+      "ebook_id": "51740",
+      "doc_id": "pg51740",
+      "rel_path": "51740/pg51740.txt",
+      "title": "Don't Look Now",
+      "author": "Leonard Rubin",
+      "language": "English",
+      "bytes": 75370,
+      "sha256": "580a4c9234228c98197173ec3622127068ec4d1d893fa11225f24a38a9f62a31"
+    },
+    {
+      "ebook_id": "52647",
+      "doc_id": "pg52647",
+      "rel_path": "52647/pg52647.txt",
+      "title": "Incidents in a Gipsy's Life",
+      "author": "George Smith",
+      "language": "English",
+      "bytes": 64574,
+      "sha256": "a056f4e811854d042dfd4c56190cd3730f1e88e2aef9dab43249098afdb2b052"
+    },
+    {
+      "ebook_id": "52712",
+      "doc_id": "pg52712",
+      "rel_path": "52712/pg52712.txt",
+      "title": "The Two Treaties; or, Hope for Jerusalem",
+      "author": "Edward Hoare",
+      "language": "English",
+      "bytes": 42841,
+      "sha256": "8d91ecb3143d7723480af21c29600ab354140f6fa734bab6175b72d00a23e47e"
+    },
+    {
+      "ebook_id": "53002",
+      "doc_id": "pg53002",
+      "rel_path": "53002/pg53002.txt",
+      "title": "A Legend of Goat Island",
+      "author": "Peter A. Porter",
+      "language": "English",
+      "bytes": 40306,
+      "sha256": "53bc9c9763e9f34737acf0a2763016ed06d958b6bf71b168d058451564c60dfc"
+    },
+    {
+      "ebook_id": "53260",
+      "doc_id": "pg53260",
+      "rel_path": "53260/pg53260.txt",
+      "title": "Nietzsche: His Life and Works",
+      "author": "Anthony M. Ludovici",
+      "language": "English",
+      "bytes": 153192,
+      "sha256": "5aa7943028c8316dc903e0032b05e6c7a07fdacfb8ff46c05097206be6fc0a3d"
+    },
+    {
+      "ebook_id": "53531",
+      "doc_id": "pg53531",
+      "rel_path": "53531/pg53531.txt",
+      "title": "Fire-making Apparatus in the U. S. National Museum",
+      "author": "Walter Hough",
+      "language": "English",
+      "bytes": 157398,
+      "sha256": "9cb8ba6fc63433371c5b5f882c51a015a766d68be935a7b5e91d8889f8d5eed0"
+    },
+    {
+      "ebook_id": "55931",
+      "doc_id": "pg55931",
+      "rel_path": "55931/pg55931.txt",
+      "title": "California Missions: A Guide to the Historic Trails of the Padres",
+      "author": "Karl F. Brown",
+      "language": "English",
+      "bytes": 44057,
+      "sha256": "dd9ba93b00c75a70403a151ac0bc606dd32c49791a1fe5bd8ea8c560ac7abc5f"
+    },
+    {
+      "ebook_id": "57576",
+      "doc_id": "pg57576",
+      "rel_path": "57576/pg57576.txt",
+      "title": "A Method of Tanning without Bark",
+      "author": "William Maple",
+      "language": "English",
+      "bytes": 56841,
+      "sha256": "151bd16cb6ac2abd4969b096655b079d175645dc709792e331640bd9b4e6a640"
+    },
+    {
+      "ebook_id": "58228",
+      "doc_id": "pg58228",
+      "rel_path": "58228/pg58228.txt",
+      "title": "The Legends of the Iroquois",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 235939,
+      "sha256": "f60f4046731e8abbc5a947fed820078f7e96b63c6a86bf6f52963e2c5d329855"
+    },
+    {
+      "ebook_id": "58721",
+      "doc_id": "pg58721",
+      "rel_path": "58721/pg58721.txt",
+      "title": "Unwelcomed Visitor",
+      "author": "Joseph Samachson",
+      "language": "English",
+      "bytes": 38699,
+      "sha256": "03eafda8c8a4517731cfcf0d036d1d2768eb4ead5a66e53665adf3379fbefb80"
+    },
+    {
+      "ebook_id": "58758",
+      "doc_id": "pg58758",
+      "rel_path": "58758/pg58758.txt",
+      "title": "First Stage: Moon",
+      "author": "Dick Hetschel",
+      "language": "English",
+      "bytes": 26794,
+      "sha256": "664d74a90a73bcfd464fdf579129c81e0f9c58cc8a134bfb557831eb6ddccccb"
+    },
+    {
+      "ebook_id": "59155",
+      "doc_id": "pg59155",
+      "rel_path": "59155/pg59155.txt",
+      "title": "Pueblo Bonito: Chaco Culture National Historic Park, New Mexico",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 41411,
+      "sha256": "3446d290bb6003cf1424b7dd325452fb5b43ae506452e50b47fa36cbc2b4e91a"
+    },
+    {
+      "ebook_id": "59243",
+      "doc_id": "pg59243",
+      "rel_path": "59243/pg59243.txt",
+      "title": "The Pacifists",
+      "author": "Charles E. Fritch",
+      "language": "English",
+      "bytes": 38291,
+      "sha256": "04967e14aefdd917920556f2f1791f70393d6219322344314aafa528a9e7a596"
+    },
+    {
+      "ebook_id": "59345",
+      "doc_id": "pg59345",
+      "rel_path": "59345/pg59345.txt",
+      "title": "Slow Burn",
+      "author": "Henry Still",
+      "language": "English",
+      "bytes": 58745,
+      "sha256": "f6a48a1f1e1aa25e2825845875d201108998fbedeb58e4dff6cdfeca65c7f300"
+    },
+    {
+      "ebook_id": "59376",
+      "doc_id": "pg59376",
+      "rel_path": "59376/pg59376.txt",
+      "title": "The Patriot",
+      "author": "Charles L. Fontenay",
+      "language": "English",
+      "bytes": 46091,
+      "sha256": "877dbca1290e58206fd622e0812a74a62460ad730d7ca8c3db3a37fd1592015e"
+    },
+    {
+      "ebook_id": "59421",
+      "doc_id": "pg59421",
+      "rel_path": "59421/pg59421.txt",
+      "title": "Chushingura; Or, The Treasury of Loyal Retainers",
+      "author": "Izumo Takeda",
+      "language": "English",
+      "bytes": 313644,
+      "sha256": "647d5cfe9d652c6ae6825372050d9ae673af658d8016330386e875883312936e"
+    },
+    {
+      "ebook_id": "59545",
+      "doc_id": "pg59545",
+      "rel_path": "59545/pg59545.txt",
+      "title": "Wrong Analogy",
+      "author": "Joseph Shallit",
+      "language": "English",
+      "bytes": 79633,
+      "sha256": "5205b69a541b8f74f8ef352cf931092417096267961698f1cd1baf218cffb2a9"
+    },
+    {
+      "ebook_id": "59581",
+      "doc_id": "pg59581",
+      "rel_path": "59581/pg59581.txt",
+      "title": "Brain Teaser",
+      "author": "Tom Godwin",
+      "language": "English",
+      "bytes": 62642,
+      "sha256": "34be3073a8687a417922e9db4d91c6da803795a4e661059d4f7dcf76ad348dec"
+    },
+    {
+      "ebook_id": "59616",
+      "doc_id": "pg59616",
+      "rel_path": "59616/pg59616.txt",
+      "title": "A Little Knowledge",
+      "author": "R. R. Winterbotham",
+      "language": "English",
+      "bytes": 40059,
+      "sha256": "a90b09f8ca943f4f6f1fd4b20fac1f27b0d1c580d1ea3164d5c70d53a0319af7"
+    },
+    {
+      "ebook_id": "59690",
+      "doc_id": "pg59690",
+      "rel_path": "59690/pg59690.txt",
+      "title": "Montezuma Castle National Monument, Arizona (1959)",
+      "author": "United States. National Park Service",
+      "language": "English",
+      "bytes": 30140,
+      "sha256": "2738b93f37f428f34c98318584bf1c2cfc5ad21ea8eebcc47992303fd857a6f3"
+    },
+    {
+      "ebook_id": "59761",
+      "doc_id": "pg59761",
+      "rel_path": "59761/pg59761.txt",
+      "title": "Natural Bridges National Monument (1954)",
+      "author": "United States. National Park Service",
+      "language": "English",
+      "bytes": 31785,
+      "sha256": "5c0214df5ca42a8929be9ef7af1ab8ff11901b66c1c3ec7883586a0afac542dd"
+    },
+    {
+      "ebook_id": "59946",
+      "doc_id": "pg59946",
+      "rel_path": "59946/pg59946.txt",
+      "title": "Shapes of Greek Vases",
+      "author": "N.Y.) Metropolitan Museum of Art (New York",
+      "language": "English",
+      "bytes": 37996,
+      "sha256": "7405d83c88300798d9664fc2df4d76208b749955659260590f52aa24cc2ce57c"
+    },
+    {
+      "ebook_id": "60020",
+      "doc_id": "pg60020",
+      "rel_path": "60020/pg60020.txt",
+      "title": "Pretty Quadroon",
+      "author": "Charles L. Fontenay",
+      "language": "English",
+      "bytes": 71931,
+      "sha256": "82d18cbf541dcc45b86c250e254c7af856e53c6044310ba399bb449f00133d37"
+    },
+    {
+      "ebook_id": "60507",
+      "doc_id": "pg60507",
+      "rel_path": "60507/pg60507.txt",
+      "title": "The Super Opener",
+      "author": "Michael Zuroy",
+      "language": "English",
+      "bytes": 46406,
+      "sha256": "d22aae34f73f1299633ae8efa31d70a808141a73e98786240342dd33ae5210dc"
+    },
+    {
+      "ebook_id": "60653",
+      "doc_id": "pg60653",
+      "rel_path": "60653/pg60653.txt",
+      "title": "Car Pool",
+      "author": "Rosel George Brown",
+      "language": "English",
+      "bytes": 52006,
+      "sha256": "59210e9e423ff7dae34928bc3161e48cc4e21c12a657167826de63611a5a1b17"
+    },
+    {
+      "ebook_id": "60862",
+      "doc_id": "pg60862",
+      "rel_path": "60862/pg60862.txt",
+      "title": "Thirty Degrees Cattywonkus",
+      "author": "James Bell",
+      "language": "English",
+      "bytes": 45312,
+      "sha256": "8901be1c3a6b33ea289914ece9fc7583510bfddbe97a1c719eb5f6bac2ff9428"
+    },
+    {
+      "ebook_id": "61052",
+      "doc_id": "pg61052",
+      "rel_path": "61052/pg61052.txt",
+      "title": "Spawning Ground",
+      "author": "Lester Del Rey",
+      "language": "English",
+      "bytes": 41047,
+      "sha256": "6f4c33c272414d48b523dda5a228312c2bbf3dd399b9aab96e45145f9643fc3e"
+    },
+    {
+      "ebook_id": "61198",
+      "doc_id": "pg61198",
+      "rel_path": "61198/pg61198.txt",
+      "title": "Aide Memoire",
+      "author": "Keith Laumer",
+      "language": "English",
+      "bytes": 58310,
+      "sha256": "37c2ae450316284533eda70c1082934456b61a84223e268e3a46ff497a497df6"
+    },
+    {
+      "ebook_id": "61243",
+      "doc_id": "pg61243",
+      "rel_path": "61243/pg61243.txt",
+      "title": "The Snowbank Orbit",
+      "author": "Fritz Leiber",
+      "language": "English",
+      "bytes": 54890,
+      "sha256": "bf864a3cafb9d54be9528647658fca6838680d7d19d80d21192ab721781701f2"
+    },
+    {
+      "ebook_id": "61371",
+      "doc_id": "pg61371",
+      "rel_path": "61371/pg61371.txt",
+      "title": "Captain of the Kali",
+      "author": "Gary Wright",
+      "language": "English",
+      "bytes": 60563,
+      "sha256": "215b6eeb479fd4a569d055085ee35d0cf85440610f05eae9651ca6c94b03682a"
+    },
+    {
+      "ebook_id": "61459",
+      "doc_id": "pg61459",
+      "rel_path": "61459/pg61459.txt",
+      "title": "The Governor of Glave",
+      "author": "Keith Laumer",
+      "language": "English",
+      "bytes": 79668,
+      "sha256": "d7e08a4127598da675a2b7fadad426d467f55e60d3fd8508f09c55c7361b7880"
+    },
+    {
+      "ebook_id": "61976",
+      "doc_id": "pg61976",
+      "rel_path": "61976/pg61976.txt",
+      "title": "\"Shadrach\"",
+      "author": "Nelson S. Bond",
+      "language": "English",
+      "bytes": 77946,
+      "sha256": "eb67d95d1457227229f22b625c07316352116cbf2015e6568bb573062d93c827"
+    },
+    {
+      "ebook_id": "62241",
+      "doc_id": "pg62241",
+      "rel_path": "62241/pg62241.txt",
+      "title": "Peril of the Blue World",
+      "author": "Robert Abernathy",
+      "language": "English",
+      "bytes": 45375,
+      "sha256": "da4552c5b1af89150a4f668cf66bc7b785390288702e5ce15e26015a8ac664ba"
+    },
+    {
+      "ebook_id": "62350",
+      "doc_id": "pg62350",
+      "rel_path": "62350/pg62350.txt",
+      "title": "Mutiny in the Void",
+      "author": "Charles R. Tanner",
+      "language": "English",
+      "bytes": 50687,
+      "sha256": "bd0f09cc89332307bbb2c985161d2afc0e1ccdcc9471e35ed691e272a596e33f"
+    },
+    {
+      "ebook_id": "62443",
+      "doc_id": "pg62443",
+      "rel_path": "62443/pg62443.txt",
+      "title": "Destination\u2014Death",
+      "author": "Wilbur S. Peacock",
+      "language": "English",
+      "bytes": 41876,
+      "sha256": "bbe12a8c3d71262bc3d93af7b7df7a4939f6780fa0e4b713a9ff56a3ce08d41d"
+    },
+    {
+      "ebook_id": "62920",
+      "doc_id": "pg62920",
+      "rel_path": "62920/pg62920.txt",
+      "title": "Sketches and Cartoons",
+      "author": "Charles Dana Gibson",
+      "language": "English",
+      "bytes": 28904,
+      "sha256": "19bccb11169d110ab7ea19b16be65c643d444a6685d31a41452f4ecad03a9130"
+    },
+    {
+      "ebook_id": "62990",
+      "doc_id": "pg62990",
+      "rel_path": "62990/pg62990.txt",
+      "title": "Islam",
+      "author": "Annie H. Small",
+      "language": "English",
+      "bytes": 77385,
+      "sha256": "cce69216fd68ed0b61507893e3bb950f4c3fe95b65f629bea2812b3d0657e5d0"
+    },
+    {
+      "ebook_id": "63095",
+      "doc_id": "pg63095",
+      "rel_path": "63095/pg63095.txt",
+      "title": "Quartz from the Uplands",
+      "author": "Lewis McKenzie Turner",
+      "language": "English",
+      "bytes": 29392,
+      "sha256": "9350a3300e20ed6f42dfb8d858113899e43b115d4a9ba3e4038d3cfe09cbf63e"
+    },
+    {
+      "ebook_id": "63419",
+      "doc_id": "pg63419",
+      "rel_path": "63419/pg63419.txt",
+      "title": "Death Star",
+      "author": "Tom Pace",
+      "language": "English",
+      "bytes": 46283,
+      "sha256": "90d83516ef486df404b269f643f606b54f6be62ed12f36cbc503d48b243fee0f"
+    },
+    {
+      "ebook_id": "63477",
+      "doc_id": "pg63477",
+      "rel_path": "63477/pg63477.txt",
+      "title": "Image of Splendor",
+      "author": "Lu Kella",
+      "language": "English",
+      "bytes": 49529,
+      "sha256": "b731779cc81991c17c68c255f36be5ea40171e45b18349d52308ef46ecdb9f48"
+    },
+    {
+      "ebook_id": "63584",
+      "doc_id": "pg63584",
+      "rel_path": "63584/pg63584.txt",
+      "title": "The Nuclear Ship Savannah",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 56913,
+      "sha256": "093b992f75e6a6a32bc593957bbf7a1b9836b2289a66247554efd4c12f49a1b6"
+    },
+    {
+      "ebook_id": "63741",
+      "doc_id": "pg63741",
+      "rel_path": "63741/pg63741.txt",
+      "title": "The Galactic Ghost",
+      "author": "Mack Reynolds",
+      "language": "English",
+      "bytes": 37942,
+      "sha256": "78f35067076df6aec219c0f18d95ae320f3e9a1c3247f8fb0ca2d9a1a760835f"
+    },
+    {
+      "ebook_id": "63827",
+      "doc_id": "pg63827",
+      "rel_path": "63827/pg63827.txt",
+      "title": "Asleep in Armageddon",
+      "author": "Ray Bradbury",
+      "language": "English",
+      "bytes": 47317,
+      "sha256": "7182c023ebdfe74ec14b0a99275339bb00bd38074b135894d277429fd8853ee9"
+    },
+    {
+      "ebook_id": "63889",
+      "doc_id": "pg63889",
+      "rel_path": "63889/pg63889.txt",
+      "title": "The Luminous Blonde",
+      "author": "Hayden Howard",
+      "language": "English",
+      "bytes": 31166,
+      "sha256": "1e75ec9e758a17ac96d942da0ac7b4a4f886f7bcfe3315cb75649fdd63d2213a"
+    },
+    {
+      "ebook_id": "63945",
+      "doc_id": "pg63945",
+      "rel_path": "63945/pg63945.txt",
+      "title": "Poison Planet",
+      "author": "William Oberfield",
+      "language": "English",
+      "bytes": 54146,
+      "sha256": "8f78865b14b93a872902248d0065114e3fd272fab36df37ba49cdc937370a9ee"
+    },
+    {
+      "ebook_id": "64076",
+      "doc_id": "pg64076",
+      "rel_path": "64076/pg64076.txt",
+      "title": "Out of the Dark Nebula",
+      "author": "Milton L. Coe",
+      "language": "English",
+      "bytes": 57451,
+      "sha256": "259b4065309e8bf9d467f97b386e82c10e0b1f3457501f0eadfcd07da04ebdac"
+    },
+    {
+      "ebook_id": "64157",
+      "doc_id": "pg64157",
+      "rel_path": "64157/pg64157.txt",
+      "title": "Atavism",
+      "author": "Erik Fennel",
+      "language": "English",
+      "bytes": 41037,
+      "sha256": "363b37d91a5028c6cefaf37e397a3424cf86f975e916cc811efb95689088caad"
+    },
+    {
+      "ebook_id": "64181",
+      "doc_id": "pg64181",
+      "rel_path": "64181/pg64181.txt",
+      "title": "Rocket Summer",
+      "author": "Ray Bradbury",
+      "language": "English",
+      "bytes": 48054,
+      "sha256": "e9d6416468ecb17b8f79fe850b6eed1970cd3bc7e8e17a5069e822f6e4039432"
+    },
+    {
+      "ebook_id": "64293",
+      "doc_id": "pg64293",
+      "rel_path": "64293/pg64293.txt",
+      "title": "Assignment in the Dawn",
+      "author": "Bryce Walton",
+      "language": "English",
+      "bytes": 57199,
+      "sha256": "32302e7cd842dda4a7a85beebdb865ee7accec3b0629383ed079758a2ec20a80"
+    },
+    {
+      "ebook_id": "64354",
+      "doc_id": "pg64354",
+      "rel_path": "64354/pg64354.txt",
+      "title": "Me, Myself and I",
+      "author": "William Tenn",
+      "language": "English",
+      "bytes": 50146,
+      "sha256": "08ff77879cbaa87b32ba5b24d1f8efdd69c415f020b2ebfc132e471f6a1cc49e"
+    },
+    {
+      "ebook_id": "64507",
+      "doc_id": "pg64507",
+      "rel_path": "64507/pg64507.txt",
+      "title": "Ricardo's Virus",
+      "author": "William Tenn",
+      "language": "English",
+      "bytes": 53258,
+      "sha256": "0c9a2c669f06649399805e9cd955efef57a7f924a9744b3a42b276276e5936fa"
+    },
+    {
+      "ebook_id": "64672",
+      "doc_id": "pg64672",
+      "rel_path": "64672/pg64672.txt",
+      "title": "Tubemonkey",
+      "author": "Jerome Bixby",
+      "language": "English",
+      "bytes": 46173,
+      "sha256": "68bca98f35a932971670d664ad9be5b70421b11b16a713892c86433362e8242b"
+    },
+    {
+      "ebook_id": "64813",
+      "doc_id": "pg64813",
+      "rel_path": "64813/pg64813.txt",
+      "title": "The Lightning's Course",
+      "author": "John Victor Peterson",
+      "language": "English",
+      "bytes": 75540,
+      "sha256": "face31496f0de8728f6f2d6a8bf2eec0bba91fc9e3f90256babf63f21e34e7f3"
+    },
+    {
+      "ebook_id": "64841",
+      "doc_id": "pg64841",
+      "rel_path": "64841/pg64841.txt",
+      "title": "Dark Reality",
+      "author": "Robert Moore Williams",
+      "language": "English",
+      "bytes": 76322,
+      "sha256": "756127a35fd3b2efb1be269ac372bc2ea4746e9afc399d82035627a967264d39"
+    },
+    {
+      "ebook_id": "65020",
+      "doc_id": "pg65020",
+      "rel_path": "65020/pg65020.txt",
+      "title": "The Complete Distiller",
+      "author": "A. Cooper",
+      "language": "English",
+      "bytes": 356068,
+      "sha256": "0e40640de66b7b452076ea19821c880dd26572f216af967d8c6a5de8105259cc"
+    },
+    {
+      "ebook_id": "65053",
+      "doc_id": "pg65053",
+      "rel_path": "65053/pg65053.txt",
+      "title": "Meet Me in Tomorrow",
+      "author": "Chester S. Geier",
+      "language": "English",
+      "bytes": 60652,
+      "sha256": "c4b060f65b4c234b52aed26852f4e23db916942cfa005da454c6e93e9fd198cd"
+    },
+    {
+      "ebook_id": "65119",
+      "doc_id": "pg65119",
+      "rel_path": "65119/pg65119.txt",
+      "title": "Homecoming Horde",
+      "author": "Robert Silverberg",
+      "language": "English",
+      "bytes": 29506,
+      "sha256": "70b876c8cd03a47ed1efaf98002fd35f5688268a4200a5a1e96bbb11dfb770aa"
+    },
+    {
+      "ebook_id": "65185",
+      "doc_id": "pg65185",
+      "rel_path": "65185/pg65185.txt",
+      "title": "Beyond the Ultra-Violet",
+      "author": "Frank M. Robinson",
+      "language": "English",
+      "bytes": 33816,
+      "sha256": "8018ee58a729f837993ac3628565ac3d2bbc7953d951cdf3d038d1628f717f7f"
+    },
+    {
+      "ebook_id": "65321",
+      "doc_id": "pg65321",
+      "rel_path": "65321/pg65321.txt",
+      "title": "A Pictorial Guide to Mesa Verde National Park",
+      "author": "Ansel F. Hall",
+      "language": "English",
+      "bytes": 44679,
+      "sha256": "c28e8762505bf48c8fac5ea83a6ebee2f85209be75e53559a67966b1365ec1dd"
+    },
+    {
+      "ebook_id": "65551",
+      "doc_id": "pg65551",
+      "rel_path": "65551/pg65551.txt",
+      "title": "Devils Postpile National Monument, California [1984]",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 26346,
+      "sha256": "d6cec2f11b33e7934c32aeb2e2a3ddc1f61d154c86ea0311b429844007f3f088"
+    },
+    {
+      "ebook_id": "65691",
+      "doc_id": "pg65691",
+      "rel_path": "65691/pg65691.txt",
+      "title": "The Alien Dies at Dawn",
+      "author": "Randall Garrett",
+      "language": "English",
+      "bytes": 43692,
+      "sha256": "bb6acd52dbd33ed9f43cbbedb42b237e8ace83869fe39d3ed3d424a78c9ee818"
+    },
+    {
+      "ebook_id": "65857",
+      "doc_id": "pg65857",
+      "rel_path": "65857/pg65857.txt",
+      "title": "Nalakihu-Citadel Trail, Wupatki National Monument, Arizona",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 38961,
+      "sha256": "89609559585474d52c4aaa61c9dcf1b81d7bd2d7f4ef632f5c67d26596a933b3"
+    },
+    {
+      "ebook_id": "66009",
+      "doc_id": "pg66009",
+      "rel_path": "66009/pg66009.txt",
+      "title": "The Dream-God, or, A Singular Evolvement of Thought in Sleep",
+      "author": "John Cuningham",
+      "language": "English",
+      "bytes": 72912,
+      "sha256": "07ed77425c670d31e4daeaabaef01cf4b2a73c7f02545b189b0c425fe8b89a91"
+    },
+    {
+      "ebook_id": "66138",
+      "doc_id": "pg66138",
+      "rel_path": "66138/pg66138.txt",
+      "title": "Guaranteed\u2014Forever!",
+      "author": "Frank M. Robinson",
+      "language": "English",
+      "bytes": 48457,
+      "sha256": "a20029ae84736fd0248bd8f73c132d8ecd2e3a1706e2130ee30dcdb93355262c"
+    },
+    {
+      "ebook_id": "66283",
+      "doc_id": "pg66283",
+      "rel_path": "66283/pg66283.txt",
+      "title": "The Disembodied Man",
+      "author": "Jack Owen Jardine",
+      "language": "English",
+      "bytes": 42764,
+      "sha256": "d7c867c9d910f49a6142ef1d3bf4cbe60f688f9e1131e84b4d3ae5fea870d505"
+    },
+    {
+      "ebook_id": "66395",
+      "doc_id": "pg66395",
+      "rel_path": "66395/pg66395.txt",
+      "title": "The Queen of Space",
+      "author": "Joseph Slotkin",
+      "language": "English",
+      "bytes": 56227,
+      "sha256": "99a7f9a095af89c5c4ad7e19849c69fb4827aa5395afc135b1cd009a23d8f26c"
+    },
+    {
+      "ebook_id": "66436",
+      "doc_id": "pg66436",
+      "rel_path": "66436/pg66436.txt",
+      "title": "Trouble Near the Sun",
+      "author": "Alan J. Ramm",
+      "language": "English",
+      "bytes": 49987,
+      "sha256": "d74d8fa8406ea69312652692235ff3b26c39dc7e5a3d5788aff8bdd007271818"
+    },
+    {
+      "ebook_id": "66563",
+      "doc_id": "pg66563",
+      "rel_path": "66563/pg66563.txt",
+      "title": "The Red Man's Rebuke",
+      "author": "Simon Pokagon",
+      "language": "English",
+      "bytes": 45661,
+      "sha256": "e8c82b57f0d040b2b49be7d6bf24aa54f8d30f50a2d3bc75e46ec4fd6131e6be"
+    },
+    {
+      "ebook_id": "67105",
+      "doc_id": "pg67105",
+      "rel_path": "67105/pg67105.txt",
+      "title": "The Animals' Christmas Tree",
+      "author": "John P. Peters",
+      "language": "English",
+      "bytes": 37208,
+      "sha256": "bfe3a92b9cc07e8f7d99bcb28f72bd670ef6b68fea23ee413b1805df18818e72"
+    },
+    {
+      "ebook_id": "67324",
+      "doc_id": "pg67324",
+      "rel_path": "67324/pg67324.txt",
+      "title": "Placebo",
+      "author": "David Mason",
+      "language": "English",
+      "bytes": 29377,
+      "sha256": "fa4388e11d79085f626111bed1c18d900fd10839c7e0b298aa65bdcb760e377c"
+    },
+    {
+      "ebook_id": "67587",
+      "doc_id": "pg67587",
+      "rel_path": "67587/pg67587.txt",
+      "title": "Stroke of Genius",
+      "author": "Randall Garrett",
+      "language": "English",
+      "bytes": 73027,
+      "sha256": "cace300793b04d77ff31626b15d4a7058239a5254a7089c0c8253a58986c57ff"
+    },
+    {
+      "ebook_id": "67836",
+      "doc_id": "pg67836",
+      "rel_path": "67836/pg67836.txt",
+      "title": "Remarks on the Importance of the Study of Political Pamphlets, Weekly Papers, Periodical Papers, Daily Papers, Political Music, &c.",
+      "author": "unknown",
+      "language": "English",
+      "bytes": 73086,
+      "sha256": "aeceac8684fcf228d642bfcee28dfb8a17d17cfbefc85efe7e236b7bba3ef82a"
+    },
+    {
+      "ebook_id": "68170",
+      "doc_id": "pg68170",
+      "rel_path": "68170/pg68170.txt",
+      "title": "Dream's end",
+      "author": "Henry Kuttner",
+      "language": "English",
+      "bytes": 50207,
+      "sha256": "00599408b0bce5b4d7587544cdba9043dc797cc3867082db014aa40ae015ef72"
+    },
+    {
+      "ebook_id": "68204",
+      "doc_id": "pg68204",
+      "rel_path": "68204/pg68204.txt",
+      "title": "Ballads from the Danish and Original Verses",
+      "author": "E. M. Smith-Dampier",
+      "language": "English",
+      "bytes": 71127,
+      "sha256": "5b972dec23fc57340ed21f946c18247f53c5348f740b24e8f7865fc651997204"
+    },
+    {
+      "ebook_id": "68233",
+      "doc_id": "pg68233",
+      "rel_path": "68233/pg68233.txt",
+      "title": "The incredible invasion",
+      "author": "George O. Smith",
+      "language": "English",
+      "bytes": 58531,
+      "sha256": "5d09e4a05565dbaa4148970e6aee6bb5f62f91e3632a532ebad0e3bfa9c19811"
+    },
+    {
+      "ebook_id": "68547",
+      "doc_id": "pg68547",
+      "rel_path": "68547/pg68547.txt",
+      "title": "He",
+      "author": "H. P. Lovecraft",
+      "language": "English",
+      "bytes": 44737,
+      "sha256": "5a788d9bc9aa12bec397e82d4785df9528c0a2279df0ea075de8bb413461736a"
+    },
+    {
+      "ebook_id": "68599",
+      "doc_id": "pg68599",
+      "rel_path": "68599/pg68599.txt",
+      "title": "The unseen blushers",
+      "author": "Alfred Bester",
+      "language": "English",
+      "bytes": 38780,
+      "sha256": "e114a78a60287c5411aa3615e81f463c1838f7d91ad18726a5d29cc11b2ff6b0"
+    },
+    {
+      "ebook_id": "68659",
+      "doc_id": "pg68659",
+      "rel_path": "68659/pg68659.txt",
+      "title": "The impossible invention",
+      "author": "Robert Moore Williams",
+      "language": "English",
+      "bytes": 50972,
+      "sha256": "362855683e3dc0208ead8bd47c43ad2f814e417b41aa9ba68a7a30e5e59b272f"
+    },
+    {
+      "ebook_id": "69156",
+      "doc_id": "pg69156",
+      "rel_path": "69156/pg69156.txt",
+      "title": "Observations on the slave trade and a description of some part of the coast of Guinea, during a voyage, made in 1787, and 1788, in company with Doctor A. Sparrman and Captain Arrehenius",
+      "author": "Carl Bernhard Wadstr\u00f6m",
+      "language": "English",
+      "bytes": 100306,
+      "sha256": "989f0a2567ea5a63afb65c0bac5f21f0f2ebd40ab984cd8ee12362f2d2835b2d"
+    },
+    {
+      "ebook_id": "69215",
+      "doc_id": "pg69215",
+      "rel_path": "69215/pg69215.txt",
+      "title": "Touch the sky",
+      "author": "Alfred Coppel",
+      "language": "English",
+      "bytes": 31691,
+      "sha256": "6cf2b3401e9b08ae9169649c84db0feaa22ba958e5906d6d9bb96ab8f087e7e9"
+    },
+    {
+      "ebook_id": "69865",
+      "doc_id": "pg69865",
+      "rel_path": "69865/pg69865.txt",
+      "title": "North by night",
+      "author": "Peter Burchard",
+      "language": "English",
+      "bytes": 285894,
+      "sha256": "1ee9a64427805e6047d1138bb3bddede6a9f5aad3b8d77bada7be9247a517aaa"
+    },
+    {
+      "ebook_id": "70404",
+      "doc_id": "pg70404",
+      "rel_path": "70404/pg70404.txt",
+      "title": "The Negro as a soldier",
+      "author": "Christian A. Fleetwood",
+      "language": "English",
+      "bytes": 70568,
+      "sha256": "c27d4859144e022526365d7e95f240db8797cb6d22b234305d72f9b5193d4d64"
+    },
+    {
+      "ebook_id": "70496",
+      "doc_id": "pg70496",
+      "rel_path": "70496/pg70496.txt",
+      "title": "Turn backward, o time!",
+      "author": "Walter Kubilius",
+      "language": "English",
+      "bytes": 50385,
+      "sha256": "1b2ef08907c6dc544879e51c763437a8198d3edde11dbe8de14ff0aaf26327e7"
+    },
+    {
+      "ebook_id": "71197",
+      "doc_id": "pg71197",
+      "rel_path": "71197/pg71197.txt",
+      "title": "The haunter of the ring",
+      "author": "Robert E. Howard",
+      "language": "English",
+      "bytes": 54351,
+      "sha256": "00c4ad7e1ccfab289a89cacccdd315e3eb9bf47512bdfd3cf83cac9e6bd45dc1"
+    },
+    {
+      "ebook_id": "71491",
+      "doc_id": "pg71491",
+      "rel_path": "71491/pg71491.txt",
+      "title": "Age of anxiety",
+      "author": "Robert Silverberg",
+      "language": "English",
+      "bytes": 43069,
+      "sha256": "df022c38251b4c64707acf07185582b05e9f01d42a28a36de76597b2a624afbe"
+    },
+    {
+      "ebook_id": "72148",
+      "doc_id": "pg72148",
+      "rel_path": "72148/pg72148.txt",
+      "title": "The satellite-keeper's daughter",
+      "author": "Mark Reinsberg",
+      "language": "English",
+      "bytes": 33369,
+      "sha256": "419ae3c8e65f9d28dbe2a700e51a6fe4e1f82cfbcd847779841acf46b7a9a229"
+    },
+    {
+      "ebook_id": "72269",
+      "doc_id": "pg72269",
+      "rel_path": "72269/pg72269.txt",
+      "title": "Pattern",
+      "author": "Robert H. Rohrer",
+      "language": "English",
+      "bytes": 48172,
+      "sha256": "11b34150f65f0ed0efaaad7b307365353da66d08cc16f213f4332ef974f593ed"
+    },
+    {
+      "ebook_id": "72380",
+      "doc_id": "pg72380",
+      "rel_path": "72380/pg72380.txt",
+      "title": "Radio mates",
+      "author": "Benjamin Witwer",
+      "language": "English",
+      "bytes": 50387,
+      "sha256": "bae408e148274c35cd02233f773511937c5b82769342e4f1ca09377e347c4c74"
+    },
+    {
+      "ebook_id": "72410",
+      "doc_id": "pg72410",
+      "rel_path": "72410/pg72410.txt",
+      "title": "The walls",
+      "author": "Keith Laumer",
+      "language": "English",
+      "bytes": 48920,
+      "sha256": "c3eae338d38e9dfe02c4801f5fed20143174d07da9ed13d071bd4d2b06880f39"
+    },
+    {
+      "ebook_id": "72539",
+      "doc_id": "pg72539",
+      "rel_path": "72539/pg72539.txt",
+      "title": "Trajectory to Taurus",
+      "author": "Les Cole",
+      "language": "English",
+      "bytes": 59413,
+      "sha256": "548bff9314ea429656fb3bef52f158fecdc5e1ebbe976cbac1b04b08820f5a2b"
+    },
+    {
+      "ebook_id": "72662",
+      "doc_id": "pg72662",
+      "rel_path": "72662/pg72662.txt",
+      "title": "A time to die",
+      "author": "Harold Calin",
+      "language": "English",
+      "bytes": 66875,
+      "sha256": "2fb90272e1a6edffea7520a659b20ce27d9db95de741f12c25d967bd8ea1a70e"
+    },
+    {
+      "ebook_id": "73146",
+      "doc_id": "pg73146",
+      "rel_path": "73146/pg73146.txt",
+      "title": "Forbidden flight",
+      "author": "Chester Cohen",
+      "language": "English",
+      "bytes": 29998,
+      "sha256": "8840d4c77d45cd683ce7296bd58e89a090fc4f8f1b3c59ea58aa3b778a7b9640"
+    },
+    {
+      "ebook_id": "73354",
+      "doc_id": "pg73354",
+      "rel_path": "73354/pg73354.txt",
+      "title": "A world to die for",
+      "author": "Sam Carson",
+      "language": "English",
+      "bytes": 41379,
+      "sha256": "f3a3f160c2a744136f119ad843ae94520bf004ed987c7fafb9900e865d32ca06"
+    },
+    {
+      "ebook_id": "73431",
+      "doc_id": "pg73431",
+      "rel_path": "73431/pg73431.txt",
+      "title": "Death of a mutant",
+      "author": "Charles V. De Vet",
+      "language": "English",
+      "bytes": 47197,
+      "sha256": "ab1a74f6161e9e93a369648a63bc74930cdf03528801a9f01417a4dc3dd28fb3"
+    },
+    {
+      "ebook_id": "73793",
+      "doc_id": "pg73793",
+      "rel_path": "73793/pg73793.txt",
+      "title": "The lost race",
+      "author": "Robert E. Howard",
+      "language": "English",
+      "bytes": 49774,
+      "sha256": "ef00e2b89489aeb277fee5b951b623232630a2d82579880c34892a2653ce1a3d"
+    },
+    {
+      "ebook_id": "74049",
+      "doc_id": "pg74049",
+      "rel_path": "74049/pg74049.txt",
+      "title": "Anthropology",
+      "author": "Franz Boas",
+      "language": "English",
+      "bytes": 66015,
+      "sha256": "6a31924dacae007a09bc621f9889f696ef24b1466fea3c40ab64f77bad18a64d"
+    },
+    {
+      "ebook_id": "74098",
+      "doc_id": "pg74098",
+      "rel_path": "74098/pg74098.txt",
+      "title": "War No. 81-Q",
+      "author": "Paul Myron Anthony Linebarger",
+      "language": "English",
+      "bytes": 27013,
+      "sha256": "3df82fe72304d3474e5177c0167bc3c1a7e9495c07881120d595e9a45f44b7da"
+    },
+    {
+      "ebook_id": "74144",
+      "doc_id": "pg74144",
+      "rel_path": "74144/pg74144.txt",
+      "title": "Jackie sees a star",
+      "author": "Marion Zimmer Bradley",
+      "language": "English",
+      "bytes": 30452,
+      "sha256": "d359945c1dddf438d39354916b7a57832670506e5cbb23b54141c30a866bf0ab"
+    },
+    {
+      "ebook_id": "75602",
+      "doc_id": "pg75602",
+      "rel_path": "75602/pg75602.txt",
+      "title": "An historical sketch of the First Hillsboro Baptist Church",
+      "author": "W. Camp",
+      "language": "English",
+      "bytes": 38100,
+      "sha256": "07cbc9e06b3e23abd0c322ae7d03ca534765b5f8fe8b39c878a7a0105ac715b7"
+    },
+    {
+      "ebook_id": "75878",
+      "doc_id": "pg75878",
+      "rel_path": "75878/pg75878.txt",
+      "title": "The book of filial duty",
+      "author": "Confucius",
+      "language": "English",
+      "bytes": 90489,
+      "sha256": "0c76ff2cf7c37bf9032983b57df8037510044d36ef8778e27b6ce8fe3868ee98"
+    },
+    {
+      "ebook_id": "76114",
+      "doc_id": "pg76114",
+      "rel_path": "76114/pg76114.txt",
+      "title": "The artificial man",
+      "author": "Clare Winger Harris",
+      "language": "English",
+      "bytes": 48054,
+      "sha256": "1293f6f69558ffe12ce82130609bcc26e606bb2c3a08427d672f3a4bc5e7686e"
+    },
+    {
+      "ebook_id": "76645",
+      "doc_id": "pg76645",
+      "rel_path": "76645/pg76645.txt",
+      "title": "Return to Earth",
+      "author": "Willis Knapp Jones",
+      "language": "English",
+      "bytes": 53729,
+      "sha256": "4757148a2e5759c790fb075da057e0b89743897f7b9a6d1f62d871cb1c51cba7"
+    }
+  ]
+}
