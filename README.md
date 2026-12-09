@@ -35,6 +35,17 @@ pip install ".[mcp]"
 pip install -e ".[dev,mcp]"
 ```
 
+### Building distributions
+
+```bash
+python -m build          # sdist + wheel in dist/
+```
+
+`dist/` is git-ignored on purpose: a wheel sitting next to the source is a stale artifact
+waiting to be installed by mistake. Rebuild it from the tagged commit before uploading
+anything, and expect `python -m build --no-isolation` to fail unless `setuptools` is
+installed in the active environment (the default isolated build does not need it).
+
 ## Backups and copies
 
 Vaults run in SQLite WAL mode while a writer is open. `vault.db` on its own is a complete

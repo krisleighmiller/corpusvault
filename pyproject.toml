@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "corpusvault"
-version = "0.1.0"
+version = "0.1.1"
 description = "Local, zero-leakage hybrid semantic search and retrieval-evaluation toolkit backed by SQLite (FTS5 + sqlite-vec)."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -50,7 +50,14 @@ mcp = [
 ]
 dev = [
     "pytest>=8.0.0",
+    "build>=1.2.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/krisleighmiller/corpusvault"
+Repository = "https://github.com/krisleighmiller/corpusvault"
+Issues = "https://github.com/krisleighmiller/corpusvault/issues"
+Changelog = "https://github.com/krisleighmiller/corpusvault/commits/main"
 
 [project.scripts]
 corpusvault = "corpusvault.cli:main"
