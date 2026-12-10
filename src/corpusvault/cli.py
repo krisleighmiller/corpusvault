@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from corpusvault import __version__
 from corpusvault.chunker import (
     DEFAULT_MAX_CHARS,
     DEFAULT_MIN_CHARS,
@@ -393,6 +394,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="corpusvault",
         description="Local, zero-leakage hybrid semantic search & retrieval evaluation (SQLite).",
+    )
+    parser.add_argument(
+        "--version",
+        action="version",
+        version=f"corpusvault {__version__}",
+        help="Print the installed version and exit.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 

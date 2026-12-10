@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "corpusvault"
-version = "0.1.1"
+version = "0.1.2"
 description = "Local, zero-leakage hybrid semantic search and retrieval-evaluation toolkit backed by SQLite (FTS5 + sqlite-vec)."
 readme = "README.md"
 requires-python = ">=3.11"

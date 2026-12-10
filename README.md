@@ -21,6 +21,21 @@
 
 ## Installation
 
+### From a release wheel (no checkout)
+
+Download the wheel from the [latest release](https://github.com/krisleighmiller/corpusvault/releases/latest) and install it into a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install ./corpusvault-*.whl
+corpusvault --version
+```
+
+The first indexing or search command downloads the embedding model (about 130 MB) unless it is already cached; `--offline` refuses to fetch it and fails instead. `corpusvault` is not published to PyPI, so the release wheel or a source checkout are the two install paths.
+
+### From a source checkout
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
