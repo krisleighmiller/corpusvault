@@ -1,5 +1,9 @@
 # CorpusVault
 
+[![PyPI](https://img.shields.io/pypi/v/corpusvault.svg)](https://pypi.org/project/corpusvault/)
+[![Python](https://img.shields.io/pypi/pyversions/corpusvault.svg)](https://pypi.org/project/corpusvault/)
+[![License: MIT](https://img.shields.io/pypi/l/corpusvault.svg)](https://github.com/krisleighmiller/corpusvault/blob/main/LICENSE)
+
 **Local, zero-leakage hybrid semantic search and retrieval-evaluation toolkit backed by a single SQLite file (`FTS5` + `sqlite-vec` + `fastembed`).**
 
 `corpusvault` turns any directory of plain-text or Markdown documents into an offline, auditable hybrid search engine—with zero cloud API calls, zero external database servers, exact character-span provenance, calibrated out-of-domain rejection, and a built-in retrieval evaluation harness.
@@ -21,18 +25,24 @@
 
 ## Installation
 
-### From a release wheel (no checkout)
-
-Download the wheel from the [latest release](https://github.com/krisleighmiller/corpusvault/releases/latest) and install it into a virtual environment:
+### From PyPI
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install ./corpusvault-*.whl
+pip install corpusvault
 corpusvault --version
 ```
 
-The first indexing or search command downloads the embedding model (about 130 MB) unless it is already cached; `--offline` refuses to fetch it and fails instead. `corpusvault` is not published to PyPI, so the release wheel or a source checkout are the two install paths.
+The first indexing or search command downloads the embedding model (about 130 MB) unless it is already cached; `--offline` refuses to fetch it and fails instead.
+
+### From a release wheel (offline or pinned installs)
+
+Download the wheel from the [latest release](https://github.com/krisleighmiller/corpusvault/releases/latest) and install it:
+
+```bash
+pip install ./corpusvault-*.whl
+```
 
 ### From a source checkout
 
