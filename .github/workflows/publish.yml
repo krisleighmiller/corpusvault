@@ -9,11 +9,11 @@ on:
         description: Package index
         required: true
         type: choice
-        options: [testpypi, pypi]
+        options: pypi
         default: testpypi
       dry_run:
         description: Validate and build only (no upload)
-        required: true
+        required: false
         type: boolean
         default: true
       version:
