@@ -42,6 +42,7 @@ jobs:
       - name: Validate version and toolchain
         env:
           EXPECTED_VERSION: ${{ inputs.version }}
+          PYTHONPATH: src
         run: |
           python -c 'import os; from corpusvault import __version__; assert os.environ["EXPECTED_VERSION"] == __version__, "Version input does not match this commit"'
           python --version
